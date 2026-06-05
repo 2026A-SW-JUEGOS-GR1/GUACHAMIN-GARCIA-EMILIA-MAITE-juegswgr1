@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>El Bosque de los Ancestros</title>
+<script src="https://cdn.jsdelivr.net/npm/phaser@3.60.0/dist/phaser.min.js"></script>
+<style>
+body{margin:0;background:#0d120d;display:flex;justify-content:center;align-items:center;height:100vh}
+</style>
+</head>
+<body>
+<script>
+let currentLevel=1;
+let totalScore=0;
+let lives=3;
+let result="derrota";
+const levelTimes={1:40,2:35,3:30};
+
+let audioCtx = null;
+let musicInterval = null;
+
+function initGlobalAudio() {
+ if (!audioCtx) {
+  audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+ }
+ if (audioCtx.state === 'suspended') {
+  audioCtx.resume();
+ }
+ if (!musicInterval) {
+  const notes = [196.00, 220.00, 261.63, 293.66, 329.63]; 
+  let step = 0;
+  musicInterval = setInterval(() => {
+   if (!audioCtx || audioCtx.state === 'suspended') return;
+   if (step % 2 === 0) {
+    let osc = audioCtx.createOscillator();
+    let gain = audioCtx.createGain();
+    osc.type = 'square'; 
+    osc.frequency.setValueAtTime(notes[(step + currentLevel) % notes.length], audioCtx.currentTime);
+    gain.gain.setValueAtTime(0.03, audioCtx.currentTime);
+    gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + 0.3);
+    osc.connect(gain);
+    gain.connect(audioCtx.destination);
+    osc.start();
+    osc.stop(audioCtx.currentTime + 0.3);
+   }
+   step++;
+  }, 260);
+ }
+}
+
+function stopGlobalMusic() {
+ if (musicInterval) {
+  clearInterval(musicInterval);
+  musicInterval = null;
+ }
+}
+
+function playSFX(type) {
+ if (!audioCtx || audioCtx.state === 'suspended') return;
+ let osc = audioCtx.createOscillator();
+ let gain = audioCtx.createGain();
+ osc.connect(gain);
+ gain.connect(audioCtx.destination);
+ osc.type = 'square';
+
+ if (type === 'gem') {
+  osc.frequency.setValueAtTime(600, audioCtx.currentTime);
+  osc.frequency.setValueAtTime(900, audioCtx.currentTime + 0.08); 
+  gain.gain.setValueAtTime(0.06, audioCtx.currentTime);
+  gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + 0.15);
+  osc.start();
+  osc.stop(audioCtx.currentTime + 0.15);
+ } else if (type === 'portal_appear') {
+  let now = audioCtx.currentTime;
+  const pNotes = [330.63, 392.00, 523.25, 659.25];
+  pNotes.forEach((freq, index) => {
+   let pOsc = audioCtx.createOscillator();
+   let pGain = audioCtx.createGain();
+   pOsc.type = 'square';
+   pOsc.frequency.setValueAtTime(freq, now + index * 0.08);
+   pGain.gain.setValueAtTime(0.05, now + index * 0.08);
+   pGain.gain.exponentialRampToValueAtTime(0.0001, now + index * 0.08 + 0.25);
+   pOsc.connect(pGain); pGain.connect(audioCtx.destination);
+   pOsc.start(now + index * 0.08); pOsc.stop(now + index * 0.08 + 0.25);
+  });
+ } else if (type === 'hurt') {
+  osc.frequency.setValueAtTime(220, audioCtx.currentTime);
+  osc.frequency.linearRampToValueAtTime(80, audioCtx.currentTime + 0.2);
+  gain.gain.setValueAtTime(0.08, audioCtx.currentTime);
+  gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + 0.2);
+  osc.start();
+  osc.stop(audioCtx.currentTime + 0.2);
+ } else if (type === 'portal') {
+  osc.frequency.setValueAtTime(300, audioCtx.currentTime);
+  osc.frequency.linearRampToValueAtTime(1000, audioCtx.currentTime + 0.3);
+  gain.gain.setValueAtTime(0.06, audioCtx.currentTime);
+  gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + 0.3);
+  osc.start();
+  osc.stop(audioCtx.currentTime + 0.3);
+ }
+}
+
+function playGameOverMusic(isVictory) {
+ if (!audioCtx || audioCtx.state === 'suspended') return;
+ let now = audioCtx.currentTime;
+ 
+ if (isVictory) {
+  const vNotes = [261.63, 329.63, 392.00, 523.25, 392.00, 523.25, 659.25, 783.99];
+  const vDurations = [0.15, 0.15, 0.15, 0.25, 0.12, 0.12, 0.12, 0.6];
+  let currentDelay = 0;
+
+  vNotes.forEach((freq, index) => {
+   let osc = audioCtx.createOscillator();
+   let gain = audioCtx.createGain();
+   osc.type = 'square';
+   osc.frequency.setValueAtTime(freq, now + currentDelay);
+   gain.gain.setValueAtTime(0.05, now + currentDelay);
+   gain.gain.exponentialRampToValueAtTime(0.0001, now + currentDelay + vDurations[index]);
+   osc.connect(gain); gain.connect(audioCtx.destination);
+   osc.start(now + currentDelay); osc.stop(now + currentDelay + vDurations[index]);
+   currentDelay += vDurations[index] * 0.85; 
+  });
+ } else {
+  const dNotes = [293.66, 246.94, 220.00, 164.81];
+  dNotes.forEach((freq, index) => {
+   let osc = audioCtx.createOscillator();
+   let gain = audioCtx.createGain();
+   osc.type = 'square';
+   osc.frequency.setValueAtTime(freq, now + index * 0.2);
+   gain.gain.setValueAtTime(0.05, now + index * 0.2);
+   gain.gain.exponentialRampToValueAtTime(0.0001, now + index * 0.2 + 0.5);
+   osc.connect(gain); gain.connect(audioCtx.destination);
+   osc.start(now + index * 0.2); osc.stop(now + index * 0.2 + 0.5);
+  });
+ }
+}
+
+class MenuScene extends Phaser.Scene{
+ constructor(){super("MenuScene");}
+ create(){
+  this.cameras.main.setBackgroundColor("#141b14");
+
+  let grid = this.add.graphics();
+  grid.lineStyle(2, 0x1a241a, 1);
+  for(let x=0; x<800; x+=16) grid.lineBetween(x, 0, x, 600);
+  for(let y=0; y<600; y+=16) grid.lineBetween(0, y, 800, y);
+
+  let box = this.add.graphics();
+  box.fillStyle(0x0a0f0a, 1);
+  box.fillRect(80, 80, 640, 440);
+  box.lineStyle(4, 0xffffff, 1);
+  box.strokeRect(86, 86, 628, 428);
+  box.lineStyle(2, 0x557a55, 1);
+  box.strokeRect(94, 94, 612, 412);
+
+  this.add.text(400, 150, "EL BOSQUE DE LOS ANCESTROS", {fontFamily: "Courier New", fontSize: "32px", fontStyle: "bold", color: "#d1ccb0"}).setOrigin(.5);
+  this.add.text(400, 190, "=== RECOGE LAS GEMAS Y SALVA EL BOSQUE ===", {fontFamily: "Courier New", fontSize: "14px", color: "#557a55"}).setOrigin(.5);
+
+  this.add.text(400, 260, "- RECOGE LAS 5 GEMAS POR NIVEL -\n- EVITA LOS ENEMIGOS -\n- CRUZA EL PORTAL ANTES QUE EL TIEMPO ACABE -", {fontFamily: "Courier New", fontSize: "16px", fontStyle: "bold", color: "#8ca68c", align: "center", lineSpacing: 10}).setOrigin(.5);
+  this.add.text(400, 350, "CONTROLES: [ARRIBA] [ABAJO] [IZQUIERDA] [DERECHA]", {fontFamily: "Courier New", fontSize: "14px", fontStyle: "bold", color: "#d1ccb0"}).setOrigin(.5);
+
+  let startTxt = this.add.text(400, 450, "> PULSA ENTER PARA EMPEZAR <", {fontFamily: "Courier New", fontSize: "20px", fontStyle: "bold", color: "#ffffff"}).setOrigin(.5).setInteractive();
+  
+  this.time.addEvent({
+   delay: 500, loop: true,
+   callback: () => { startTxt.setVisible(!startTxt.visible); }
+  });
+
+  const startGame = () => {
+    currentLevel=1; totalScore=0; lives=3;
+    initGlobalAudio();
+    this.scene.start("GameScene");
+  };
+
+  startTxt.on("pointerdown", startGame);
+  this.input.keyboard.once("keydown-ENTER", startGame);
+ }
+}
+
+class GameScene extends Phaser.Scene{
+ constructor(){super("GameScene");}
+ preload(){
+  this.load.image('enemySprite','https://labs.phaser.io/assets/sprites/mushroom2.png');
+  this.load.image('gem','https://labs.phaser.io/assets/sprites/chunk.png');
+  this.load.spritesheet('hero','https://labs.phaser.io/assets/sprites/dude.png',{frameWidth:32,frameHeight:48});
+ }
+
+ create(){
+  initGlobalAudio();
+
+ const layouts={
+ 1:[[1,1,1,1,1,1,1,1,1,1],[1,0,0,0,0,0,0,0,0,1],[1,0,1,1,0,1,1,0,0,1],[1,0,0,1,0,0,1,0,1,1],[1,1,0,1,1,0,1,0,0,1],[1,0,0,0,0,0,0,1,0,1],[1,0,1,0,1,1,0,1,0,1],[1,1,1,1,1,1,1,1,1,1]],
+ 2:[[1,1,1,1,1,1,1,1,1,1],[1,0,1,0,0,0,1,0,0,1],[1,0,1,0,1,0,1,1,0,1],[1,0,0,0,1,0,0,0,0,1],[1,1,1,0,1,1,1,1,0,1],[1,0,0,0,0,0,1,0,0,1],[1,0,1,1,1,0,0,0,1,1],[1,1,1,1,1,1,1,1,1,1]],
+ 3:[[1,1,1,1,1,1,1,1,1,1],[1,0,0,0,1,0,0,0,0,1],[1,1,1,0,1,0,1,1,1,1],[1,0,0,0,0,0,1,0,0,1],[1,0,1,1,1,1,1,0,1,1],[1,0,1,0,0,0,0,0,0,1],[1,0,0,0,1,1,1,1,0,1],[1,1,1,1,1,1,1,1,1,1]]
+ };
+ this.map=layouts[currentLevel];
+ this.tile=80;
+
+ this.obstacles=this.physics.add.staticGroup();
+
+ for(let r=0;r<this.map.length;r++){
+  for(let c=0;c<this.map[r].length;c++){
+   let groundColor = ((r+c)%2===0) ? 0x162216 : 0x121c12;
+   this.add.rectangle(c*80+40,r*80+40,80,80,groundColor).setStrokeStyle(1,0x0d140d);
+   
+   if(this.map[r][c]===1){
+    let treeContainer = this.add.container(c*80+40, r*80+40);
+    let trunk = this.add.rectangle(0, 16, 16, 32, 0x422a1d);
+    let baseLeaves = this.add.rectangle(0, -6, 48, 24, 0x1e3822);
+    let midLeaves = this.add.rectangle(0, -20, 36, 20, 0x284a2d);
+    let topLeaves = this.add.rectangle(0, -32, 20, 16, 0x345c3b);
+    
+    treeContainer.add([trunk, baseLeaves, midLeaves, topLeaves]);
+    let t = this.obstacles.create(c*80+40, r*80+40, null);
+    t.setVisible(false);
+    t.body.setSize(54, 54);
+   }
+  }
+ }
+
+ this.player=this.physics.add.sprite(120,120,'hero');
+ this.player.setCollideWorldBounds(true);
+ this.physics.add.collider(this.player,this.obstacles);
+
+ if (!this.anims.exists('walk_left')) {
+  this.anims.create({ key: 'walk_left', frames: this.anims.generateFrameNumbers('hero', { start: 0, end: 3 }), frameRate: 10, repeat: -1 });
+  this.anims.create({ key: 'idle', frames: [ { key: 'hero', frame: 4 } ], frameRate: 20 });
+  this.anims.create({ key: 'walk_right', frames: this.anims.generateFrameNumbers('hero', { start: 5, end: 8 }), frameRate: 10, repeat: -1 });
+ }
+
+ this.cursors=this.input.keyboard.createCursorKeys();
+
+ // MODIFICADO: Datos de diseño 100% estáticos (Coordenadas exactas en celdas transitables por nivel)
+ const staticLevelData = {
+  1: {
+   gems: [{r:1, c:4}, {r:1, c:8}, {r:3, c:4}, {r:5, c:2}, {r:6, c:8}],
+   portal: {r:5, c:5},
+   enemies: [{r:5, c:3, type: 'horizontal', speed: 120}]
+  },
+  2: {
+   gems: [{r:1, c:4}, {r:3, c:2}, {r:3, c:8}, {r:5, c:4}, {r:6, c:6}],
+   portal: {r:1, c:8},
+   enemies: [{r:5, c:2, type: 'horizontal', speed: 160}]
+  },
+  3: {
+   gems: [{r:1, c:2}, {r:1, c:8}, {r:3, c:4}, {r:5, c:7}, {r:6, c:2}],
+   portal: {r:6, c:8},
+   enemies: [
+    {r:3, c:1, type: 'vertical', speed: 140},
+    {r:3, c:5, type: 'vertical', speed: 140}
+   ]
+  }
+ };
+
+ const currentData = staticLevelData[currentLevel];
+
+ // Renderizado de Gemas Estáticas
+ this.gems=this.physics.add.group();
+ currentData.gems.forEach(pos => {
+  let g = this.gems.create(pos.c * 80 + 40, pos.r * 80 + 40, 'gem');
+  g.setDisplaySize(35,35);
+ });
+
+ this.physics.add.overlap(this.player,this.gems,this.collectGem,null,this);
+
+ this.portal=null;
+ this.collected=0;
+ this.timeLeft=levelTimes[currentLevel];
+ this.portalTargetCell = { x: currentData.portal.c * 80 + 40, y: currentData.portal.r * 80 + 40 };
+
+ this.scoreText=this.add.text(20,15,"GEMS:"+this.collected+"/5", {fontFamily:"Courier New", fontSize:"20px", fontStyle:"bold", color:"#ffffff"});
+ this.timeText=this.add.text(660,15,"TIME:"+this.timeLeft, {fontFamily:"Courier New", fontSize:"20px", fontStyle:"bold", color:"#ffffff"});
+ this.lifeText=this.add.text(360,15,"LIVES:"+lives, {fontFamily:"Courier New", fontSize:"20px", fontStyle:"bold", color:"#ffffff"});
+
+ this.timer=this.time.addEvent({
+  delay:1000,loop:true,
+  callback:()=>{
+   this.timeLeft--;
+   this.timeText.setText("TIME:"+this.timeLeft);
+   if(this.timeLeft<=0) this.finish("derrota");
+  }
+ });
+
+ // Configuración de Enemigos Estáticos y sus patrones de movimiento fijos
+ this.enemies = this.physics.add.group();
+ currentData.enemies.forEach(eData => {
+  let e = this.enemies.create(eData.c * 80 + 40, eData.r * 80 + 40, 'enemySprite').setScale(.6);
+  e.setTint(0xaa4444);
+  e.setBounce(1, 1);
+  e.setCollideWorldBounds(true);
+  
+  if(eData.type === 'horizontal') {
+   e.setVelocityX(eData.speed);
+  } else {
+   e.setVelocityY(eData.speed);
+  }
+ });
+
+ this.physics.add.collider(this.enemies, this.obstacles);
+ this.physics.add.overlap(this.player, this.enemies, () => {
+   lives--;
+   this.lifeText.setText("LIVES:"+lives);
+   playSFX('hurt'); 
+   this.player.setPosition(120,120);
+   if(lives<=0) this.finish("derrota");
+ }, null, this);
+ }
+
+ collectGem(player,gem){
+  gem.destroy();
+  playSFX('gem');
+  this.collected++;
+  totalScore++;
+  this.scoreText.setText("GEMS:"+this.collected+"/5");
+
+  if(this.collected===5 && !this.portal){
+   playSFX('portal_appear'); 
+   this.portal=this.physics.add.image(this.portalTargetCell.x, this.portalTargetCell.y, 'gem');
+   this.portal.setTint(0x77bbff); 
+   this.portal.setScale(2);
+   this.add.text(400,560,"[ PORTAL ACTIVO ]",{fontFamily:"Courier New", fontSize:"16px", fontStyle:"bold", color:"#77bbff"}).setOrigin(.5);
+
+   this.physics.add.overlap(this.player,this.portal,()=>{
+    playSFX('portal');
+    if(currentLevel<3){
+      currentLevel++;
+      this.scene.restart();
+    }else{
+      this.finish("victoria");
+    }
+   });
+  }
+ }
+
+ finish(r){
+  result=r;
+  if(this.timer) this.timer.destroy();
+  stopGlobalMusic();
+  this.scene.start("GameOverScene");
+ }
+
+ update(){
+  const speed=210;
+  this.player.body.setVelocity(0);
+
+  if(this.cursors.left.isDown){
+   this.player.body.setVelocityX(-speed);
+   this.player.anims.play('walk_left', true);
+  }else if(this.cursors.right.isDown){
+   this.player.body.setVelocityX(speed);
+   this.player.anims.play('walk_right', true);
+  }
+
+  if(this.cursors.up.isDown) this.player.body.setVelocityY(-speed);
+  if(this.cursors.down.isDown) this.player.body.setVelocityY(speed);
+
+  if(this.player.body.velocity.length()>0){
+   this.player.body.velocity.normalize().scale(speed);
+  }else{
+   this.player.anims.play('idle');
+  }
+ }
+}
+
+class GameOverScene extends Phaser.Scene{
+ constructor(){super("GameOverScene");}
+ create(){
+  let isWin = (result === "victoria");
+  playGameOverMusic(isWin);
+
+  this.cameras.main.setBackgroundColor("#1b1414");
+  if(isWin) this.cameras.main.setBackgroundColor("#141b14");
+
+  let grid = this.add.graphics();
+  grid.lineStyle(2, isWin ? 0x1a241a : 0x241a1a, 1);
+  for(let x=0; x<800; x+=16) grid.lineBetween(x, 0, x, 600);
+  for(let y=0; y<600; y+=16) grid.lineBetween(0, y, 800, y);
+
+  let box = this.add.graphics();
+  box.fillStyle(0x0a0505, 1);
+  if(isWin) box.fillStyle(0x050a05, 1);
+  box.fillRect(120, 100, 560, 400);
+  box.lineStyle(4, 0xffffff, 1);
+  box.strokeRect(126, 126, 548, 348);
+
+  const txt = isWin ? "VICTORIA" : "FIN DE LA PARTIDA";
+  const textColor = isWin ? "#a6cca6" : "#cca6a6";
+
+  this.add.text(400, 180, txt, {fontFamily: "Courier New", fontSize: "32px", fontStyle: "bold", color: textColor}).setOrigin(.5);
+  this.add.text(400, 220, "-------------------", {fontFamily: "Courier New", fontSize: "20px", color: "#555555"}).setOrigin(.5);
+
+  this.add.text(400, 290, `TOTAL SCORE: ${totalScore} GEMS`, {fontFamily: "Courier New", fontSize: "18px", fontStyle: "bold", color: "#ffffff"}).setOrigin(.5);
+  this.add.text(400, 340, `FINAL LEVEL: ${currentLevel}`, {fontFamily: "Courier New", fontSize: "18px", fontStyle: "bold", color: "#aaaaaa"}).setOrigin(.5);
+
+  let retryTxt = this.add.text(400, 430, "> PULSA ENTER PARA REINTENTAR <", {fontFamily: "Courier New", fontSize: "18px", fontStyle: "bold", color: "#ffffff"}).setOrigin(.5).setInteractive();
+  
+  this.time.addEvent({
+   delay: 450, loop: true,
+   callback: () => { retryTxt.setVisible(!retryTxt.visible); }
+  });
+
+  const restartGame = () => this.scene.start("MenuScene");
+
+  retryTxt.on("pointerdown", restartGame);
+  this.input.keyboard.once("keydown-ENTER", restartGame);
+ }
+}
+
+new Phaser.Game({
+ type:Phaser.AUTO,
+ width:800,
+ height:600,
+ physics:{default:'arcade',arcade:{gravity:{y:0},debug:false}},
+ scene:[MenuScene,GameScene,GameOverScene]
+});
+</script>
+</body>
+</html>
