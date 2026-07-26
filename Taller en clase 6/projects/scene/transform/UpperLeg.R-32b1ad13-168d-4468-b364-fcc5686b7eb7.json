@@ -1,0 +1,55 @@
+{
+	"tags": null,
+	"position": [
+		-0.00645356578752398,
+		0.000962254998739809,
+		-0.00182561902329326
+	],
+	"rotation": [
+		0,
+		0,
+		0
+	],
+	"rotationQuaternion": [
+		0.971677303314209,
+		-0.0322799645364285,
+		0.13601066172123,
+		0.190531745553017
+	],
+	"scaling": [
+		1,
+		1.00000178813934,
+		1.00001573562622
+	],
+	"billboardMode": 0,
+	"scalingDeterminant": 1,
+	"infiniteDistance": false,
+	"ignoreNonUniformScaling": false,
+	"reIntegrateRotationIntoRotationQuaternion": false,
+	"name": "UpperLeg.R",
+	"id": "32b1ad13-168d-4468-b364-fcc5686b7eb7",
+	"state": "",
+	"metadata": {},
+	"type": "TransformNode",
+	"uniqueId": 1242,
+	"parentId": "abec33e0-281c-4d76-9ec7-d2441db522f5",
+	"localMatrix": {
+		"0": 1,
+		"1": 0,
+		"2": 0,
+		"3": 0,
+		"4": 0,
+		"5": 1,
+		"6": 0,
+		"7": 0,
+		"8": 0,
+		"9": 0,
+		"10": 1,
+		"11": 0,
+		"12": 0,
+		"13": 0,
+		"14": 0,
+		"15": 1
+	},
+	"isEnabled": true
+}

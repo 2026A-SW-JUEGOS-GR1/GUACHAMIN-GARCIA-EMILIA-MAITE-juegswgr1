@@ -1,0 +1,55 @@
+{
+	"tags": null,
+	"position": [
+		2.23517412911711e-10,
+		0.00189366622362286,
+		5.9604643443123e-10
+	],
+	"rotation": [
+		0,
+		0,
+		0
+	],
+	"rotationQuaternion": [
+		0.138602823019028,
+		0.0249030161648989,
+		0.427062958478928,
+		0.893188834190369
+	],
+	"scaling": [
+		0.999999642372131,
+		0.999999940395355,
+		0.99999988079071
+	],
+	"billboardMode": 0,
+	"scalingDeterminant": 1,
+	"infiniteDistance": false,
+	"ignoreNonUniformScaling": false,
+	"reIntegrateRotationIntoRotationQuaternion": false,
+	"name": "Ring2.R",
+	"id": "7a65ee0c-2f08-4174-b65b-387366248eec",
+	"state": "",
+	"metadata": {},
+	"type": "TransformNode",
+	"uniqueId": 1233,
+	"parentId": "6983a087-1d91-4838-87a3-d7c18f40aca3",
+	"localMatrix": {
+		"0": 1,
+		"1": 0,
+		"2": 0,
+		"3": 0,
+		"4": 0,
+		"5": 1,
+		"6": 0,
+		"7": 0,
+		"8": 0,
+		"9": 0,
+		"10": 1,
+		"11": 0,
+		"12": 0,
+		"13": 0,
+		"14": 0,
+		"15": 1
+	},
+	"isEnabled": true
+}

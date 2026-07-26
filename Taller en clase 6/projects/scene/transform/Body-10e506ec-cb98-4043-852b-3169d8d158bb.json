@@ -1,0 +1,55 @@
+{
+	"tags": null,
+	"position": [
+		0.00005245895590633154,
+		0.014139696024358273,
+		0.0030771975871175528
+	],
+	"rotation": [
+		0,
+		0,
+		0
+	],
+	"rotationQuaternion": [
+		9.260630448062666e-37,
+		1.1920928955078125e-7,
+		-7.768379113849822e-30,
+		1
+	],
+	"scaling": [
+		1,
+		1,
+		1
+	],
+	"billboardMode": 0,
+	"scalingDeterminant": 1,
+	"infiniteDistance": false,
+	"ignoreNonUniformScaling": false,
+	"reIntegrateRotationIntoRotationQuaternion": false,
+	"name": "Body",
+	"id": "10e506ec-cb98-4043-852b-3169d8d158bb",
+	"state": "",
+	"metadata": {},
+	"type": "TransformNode",
+	"uniqueId": 605,
+	"parentId": "521b7507-7244-4ae5-84e8-169df36b5a38",
+	"localMatrix": {
+		"0": 1,
+		"1": 0,
+		"2": 0,
+		"3": 0,
+		"4": 0,
+		"5": 1,
+		"6": 0,
+		"7": 0,
+		"8": 0,
+		"9": 0,
+		"10": 1,
+		"11": 0,
+		"12": 0,
+		"13": 0,
+		"14": 0,
+		"15": 1
+	},
+	"isEnabled": true
+}

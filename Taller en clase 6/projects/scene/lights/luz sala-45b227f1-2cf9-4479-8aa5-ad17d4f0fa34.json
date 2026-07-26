@@ -1,0 +1,44 @@
+{
+	"tags": null,
+	"shadowAngle": 1.5707963267948966,
+	"diffuse": [
+		1,
+		1,
+		1
+	],
+	"specular": [
+		1,
+		1,
+		1
+	],
+	"falloffType": 0,
+	"intensity": 1,
+	"range": 1.7976931348623157e+308,
+	"intensityMode": 0,
+	"radius": 0.00001,
+	"_renderPriority": 0,
+	"shadowEnabled": true,
+	"excludeWithLayerMask": 0,
+	"includeOnlyWithLayerMask": 0,
+	"lightmapMode": 0,
+	"position": [
+		0,
+		2.5,
+		0
+	],
+	"name": "luz sala",
+	"id": "45b227f1-2cf9-4479-8aa5-ad17d4f0fa34",
+	"state": "",
+	"metadata": {
+		"script": {
+			"name": "None"
+		},
+		"_waitingParentId": null
+	},
+	"uniqueId": 99,
+	"type": 0,
+	"animations": [],
+	"ranges": [],
+	"isEnabled": true,
+	"parentId": null
+}

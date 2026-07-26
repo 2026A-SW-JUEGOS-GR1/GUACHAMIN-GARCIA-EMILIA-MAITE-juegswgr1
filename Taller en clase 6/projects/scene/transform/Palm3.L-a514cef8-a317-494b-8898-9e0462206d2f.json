@@ -1,0 +1,55 @@
+{
+	"tags": null,
+	"position": [
+		2.98023217215615e-10,
+		0.0136820003390312,
+		0
+	],
+	"rotation": [
+		0,
+		0,
+		0
+	],
+	"rotationQuaternion": [
+		-0.335566163063049,
+		-0.336440533399582,
+		-0.180589586496353,
+		0.861156523227692
+	],
+	"scaling": [
+		1,
+		1.00000011920929,
+		1.00000011920929
+	],
+	"billboardMode": 0,
+	"scalingDeterminant": 1,
+	"infiniteDistance": false,
+	"ignoreNonUniformScaling": false,
+	"reIntegrateRotationIntoRotationQuaternion": false,
+	"name": "Palm3.L",
+	"id": "a514cef8-a317-494b-8898-9e0462206d2f",
+	"state": "",
+	"metadata": {},
+	"type": "TransformNode",
+	"uniqueId": 656,
+	"parentId": "c570236a-6a85-441b-ab06-a226e18feb69",
+	"localMatrix": {
+		"0": 1,
+		"1": 0,
+		"2": 0,
+		"3": 0,
+		"4": 0,
+		"5": 1,
+		"6": 0,
+		"7": 0,
+		"8": 0,
+		"9": 0,
+		"10": 1,
+		"11": 0,
+		"12": 0,
+		"13": 0,
+		"14": 0,
+		"15": 1
+	},
+	"isEnabled": true
+}

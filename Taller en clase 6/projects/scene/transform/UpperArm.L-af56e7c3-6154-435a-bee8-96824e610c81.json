@@ -1,0 +1,55 @@
+{
+	"tags": null,
+	"position": [
+		-8.40556402259551e-10,
+		0.000840358203276992,
+		2.2934045287859e-11
+	],
+	"rotation": [
+		0,
+		0,
+		0
+	],
+	"rotationQuaternion": [
+		-0.0545857660472393,
+		-0.689886510372162,
+		0.0692138448357582,
+		0.718530774116516
+	],
+	"scaling": [
+		0.99999988079071,
+		0.99999988079071,
+		1
+	],
+	"billboardMode": 0,
+	"scalingDeterminant": 1,
+	"infiniteDistance": false,
+	"ignoreNonUniformScaling": false,
+	"reIntegrateRotationIntoRotationQuaternion": false,
+	"name": "UpperArm.L",
+	"id": "af56e7c3-6154-435a-bee8-96824e610c81",
+	"state": "",
+	"metadata": {},
+	"type": "TransformNode",
+	"uniqueId": 1194,
+	"parentId": "8900ea96-8fbf-4288-9c2e-c67202353c6b",
+	"localMatrix": {
+		"0": 1,
+		"1": 0,
+		"2": 0,
+		"3": 0,
+		"4": 0,
+		"5": 1,
+		"6": 0,
+		"7": 0,
+		"8": 0,
+		"9": 0,
+		"10": 1,
+		"11": 0,
+		"12": 0,
+		"13": 0,
+		"14": 0,
+		"15": 1
+	},
+	"isEnabled": true
+}

@@ -1,0 +1,55 @@
+{
+	"tags": null,
+	"position": [
+		-0.00636815698817372,
+		0.00296746962703764,
+		0.000324390945024788
+	],
+	"rotation": [
+		0,
+		0,
+		0
+	],
+	"rotationQuaternion": [
+		-0.012289016507566,
+		0.0530603900551796,
+		0.972767949104309,
+		0.225291058421135
+	],
+	"scaling": [
+		0.999999821186066,
+		0.99999988079071,
+		1.00000011920929
+	],
+	"billboardMode": 0,
+	"scalingDeterminant": 1,
+	"infiniteDistance": false,
+	"ignoreNonUniformScaling": false,
+	"reIntegrateRotationIntoRotationQuaternion": false,
+	"name": "Shoulder.R",
+	"id": "f546f2aa-64f0-4a47-8e99-b62855f7c75a",
+	"state": "",
+	"metadata": {},
+	"type": "TransformNode",
+	"uniqueId": 1213,
+	"parentId": "b3907212-e730-4d73-b135-1e56202c8695",
+	"localMatrix": {
+		"0": 1,
+		"1": 0,
+		"2": 0,
+		"3": 0,
+		"4": 0,
+		"5": 1,
+		"6": 0,
+		"7": 0,
+		"8": 0,
+		"9": 0,
+		"10": 1,
+		"11": 0,
+		"12": 0,
+		"13": 0,
+		"14": 0,
+		"15": 1
+	},
+	"isEnabled": true
+}

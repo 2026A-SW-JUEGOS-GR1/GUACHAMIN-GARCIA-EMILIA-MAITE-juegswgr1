@@ -1,0 +1,52 @@
+{
+	"tags": null,
+	"position": [
+		10,
+		1.4386526029219324,
+		4.899999998509884
+	],
+	"rotation": [
+		0,
+		0,
+		0
+	],
+	"scaling": [
+		0.01,
+		0.01,
+		0.01
+	],
+	"billboardMode": 0,
+	"scalingDeterminant": 1,
+	"infiniteDistance": false,
+	"ignoreNonUniformScaling": false,
+	"reIntegrateRotationIntoRotationQuaternion": false,
+	"name": "Rumba Dancing.fbx",
+	"id": "8f26a604-066f-4d8e-9cf8-c511cad6d21e",
+	"state": "",
+	"metadata": {
+		"script": {
+			"name": "None"
+		}
+	},
+	"type": "TransformNode",
+	"uniqueId": 2065,
+	"localMatrix": {
+		"0": 1,
+		"1": 0,
+		"2": 0,
+		"3": 0,
+		"4": 0,
+		"5": 1,
+		"6": 0,
+		"7": 0,
+		"8": 0,
+		"9": 0,
+		"10": 1,
+		"11": 0,
+		"12": 0,
+		"13": 0,
+		"14": 0,
+		"15": 1
+	},
+	"isEnabled": true
+}

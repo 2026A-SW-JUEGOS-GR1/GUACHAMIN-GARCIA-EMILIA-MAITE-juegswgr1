@@ -1,0 +1,55 @@
+{
+	"tags": null,
+	"position": [
+		-2.23517412911711e-10,
+		0.00189366843551397,
+		1.49011608607807e-10
+	],
+	"rotation": [
+		0,
+		0,
+		0
+	],
+	"rotationQuaternion": [
+		0.03486808389425278,
+		-0.03900550678372383,
+		0.5047189593315125,
+		0.8616968989372253
+	],
+	"scaling": [
+		0.99999988079071,
+		0.999999701976776,
+		0.99999988079071
+	],
+	"billboardMode": 0,
+	"scalingDeterminant": 1,
+	"infiniteDistance": false,
+	"ignoreNonUniformScaling": false,
+	"reIntegrateRotationIntoRotationQuaternion": false,
+	"name": "Middle2.R",
+	"id": "706aa3aa-6b50-4a4a-b954-75ea570041ea",
+	"state": "",
+	"metadata": {},
+	"type": "TransformNode",
+	"uniqueId": 669,
+	"parentId": "398b1ca8-830b-4ff9-9b13-cbac1d61b865",
+	"localMatrix": {
+		"0": 1,
+		"1": 0,
+		"2": 0,
+		"3": 0,
+		"4": 0,
+		"5": 1,
+		"6": 0,
+		"7": 0,
+		"8": 0,
+		"9": 0,
+		"10": 1,
+		"11": 0,
+		"12": 0,
+		"13": 0,
+		"14": 0,
+		"15": 1
+	},
+	"isEnabled": true
+}

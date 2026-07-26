@@ -1,0 +1,55 @@
+{
+	"tags": null,
+	"position": [
+		-0.000002481039928170503,
+		0.0000024009500521060545,
+		0.06483864784240723
+	],
+	"rotation": [
+		0,
+		0,
+		0
+	],
+	"rotationQuaternion": [
+		-0.02380962483584881,
+		-0.6327536106109619,
+		-0.028988203033804893,
+		-0.7734439969062805
+	],
+	"scaling": [
+		0.9999998211860657,
+		1,
+		0.9999999403953552
+	],
+	"billboardMode": 0,
+	"scalingDeterminant": 1,
+	"infiniteDistance": false,
+	"ignoreNonUniformScaling": false,
+	"reIntegrateRotationIntoRotationQuaternion": false,
+	"name": "Skeleton_neck_joint_1",
+	"id": "5566cfe1-b199-471f-820c-b6f7b526d490",
+	"state": "",
+	"metadata": {},
+	"type": "TransformNode",
+	"uniqueId": 264,
+	"parentId": "2a40750d-5f6a-466e-8a9b-1c8b3416ac8d",
+	"localMatrix": {
+		"0": 1,
+		"1": 0,
+		"2": 0,
+		"3": 0,
+		"4": 0,
+		"5": 1,
+		"6": 0,
+		"7": 0,
+		"8": 0,
+		"9": 0,
+		"10": 1,
+		"11": 0,
+		"12": 0,
+		"13": 0,
+		"14": 0,
+		"15": 1
+	},
+	"isEnabled": true
+}

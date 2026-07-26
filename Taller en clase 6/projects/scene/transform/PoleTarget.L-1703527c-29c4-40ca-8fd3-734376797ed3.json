@@ -1,0 +1,55 @@
+{
+	"tags": null,
+	"position": [
+		0.005850114859640598,
+		0.010580837726593018,
+		0.01709488034248352
+	],
+	"rotation": [
+		0,
+		0,
+		0
+	],
+	"rotationQuaternion": [
+		5.28398172128186e-37,
+		1.19209317972491e-7,
+		-4.4325240054253e-30,
+		1
+	],
+	"scaling": [
+		1,
+		1,
+		1
+	],
+	"billboardMode": 0,
+	"scalingDeterminant": 1,
+	"infiniteDistance": false,
+	"ignoreNonUniformScaling": false,
+	"reIntegrateRotationIntoRotationQuaternion": false,
+	"name": "PoleTarget.L",
+	"id": "1703527c-29c4-40ca-8fd3-734376797ed3",
+	"state": "",
+	"metadata": {},
+	"type": "TransformNode",
+	"uniqueId": 696,
+	"parentId": "521b7507-7244-4ae5-84e8-169df36b5a38",
+	"localMatrix": {
+		"0": 1,
+		"1": 0,
+		"2": 0,
+		"3": 0,
+		"4": 0,
+		"5": 1,
+		"6": 0,
+		"7": 0,
+		"8": 0,
+		"9": 0,
+		"10": 1,
+		"11": 0,
+		"12": 0,
+		"13": 0,
+		"14": 0,
+		"15": 1
+	},
+	"isEnabled": true
+}

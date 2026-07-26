@@ -1,0 +1,55 @@
+{
+	"tags": null,
+	"position": [
+		-6.33299357399864e-10,
+		0.00611006887629628,
+		-1.49011608607807e-10
+	],
+	"rotation": [
+		0,
+		0,
+		0
+	],
+	"rotationQuaternion": [
+		0.2771543562412262,
+		-3.053881982850726e-7,
+		3.9256395467646144e-8,
+		0.9608253836631775
+	],
+	"scaling": [
+		1,
+		0.999999582767487,
+		1.0000011920929
+	],
+	"billboardMode": 0,
+	"scalingDeterminant": 1,
+	"infiniteDistance": false,
+	"ignoreNonUniformScaling": false,
+	"reIntegrateRotationIntoRotationQuaternion": false,
+	"name": "LowerLeg.R",
+	"id": "8d43c38c-efd4-4fed-b7de-0ac9d3fca760",
+	"state": "",
+	"metadata": {},
+	"type": "TransformNode",
+	"uniqueId": 692,
+	"parentId": "6e15f6c8-ad24-48a7-aa33-3825e12e859d",
+	"localMatrix": {
+		"0": 1,
+		"1": 0,
+		"2": 0,
+		"3": 0,
+		"4": 0,
+		"5": 1,
+		"6": 0,
+		"7": 0,
+		"8": 0,
+		"9": 0,
+		"10": 1,
+		"11": 0,
+		"12": 0,
+		"13": 0,
+		"14": 0,
+		"15": 1
+	},
+	"isEnabled": true
+}

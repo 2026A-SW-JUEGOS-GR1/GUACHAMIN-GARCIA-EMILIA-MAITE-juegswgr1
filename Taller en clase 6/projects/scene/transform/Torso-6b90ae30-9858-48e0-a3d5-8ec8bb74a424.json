@@ -1,0 +1,55 @@
+{
+	"tags": null,
+	"position": [
+		-0.0000476612149213906,
+		0.00801258068531752,
+		-0.0013225288130343
+	],
+	"rotation": [
+		0,
+		0,
+		0
+	],
+	"rotationQuaternion": [
+		-0.707106828689575,
+		-2.52881108053771e-7,
+		-2.5288116489719e-7,
+		0.707106709480286
+	],
+	"scaling": [
+		1,
+		1,
+		1
+	],
+	"billboardMode": 0,
+	"scalingDeterminant": 1,
+	"infiniteDistance": false,
+	"ignoreNonUniformScaling": false,
+	"reIntegrateRotationIntoRotationQuaternion": false,
+	"name": "Torso",
+	"id": "6b90ae30-9858-48e0-a3d5-8ec8bb74a424",
+	"state": "",
+	"metadata": {},
+	"type": "TransformNode",
+	"uniqueId": 606,
+	"parentId": "10e506ec-cb98-4043-852b-3169d8d158bb",
+	"localMatrix": {
+		"0": 1,
+		"1": 0,
+		"2": 0,
+		"3": 0,
+		"4": 0,
+		"5": 1,
+		"6": 0,
+		"7": 0,
+		"8": 0,
+		"9": 0,
+		"10": 1,
+		"11": 0,
+		"12": 0,
+		"13": 0,
+		"14": 0,
+		"15": 1
+	},
+	"isEnabled": true
+}

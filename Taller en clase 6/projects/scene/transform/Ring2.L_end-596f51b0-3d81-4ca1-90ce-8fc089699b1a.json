@@ -1,0 +1,55 @@
+{
+	"tags": null,
+	"position": [
+		2.22044599961948e-18,
+		0.00131475238595158,
+		-1.11022299980974e-18
+	],
+	"rotation": [
+		0,
+		0,
+		0
+	],
+	"rotationQuaternion": [
+		-8.32667268468867e-17,
+		5.20417042793042e-18,
+		-1.04083408558608e-17,
+		1
+	],
+	"scaling": [
+		1,
+		1,
+		1
+	],
+	"billboardMode": 0,
+	"scalingDeterminant": 1,
+	"infiniteDistance": false,
+	"ignoreNonUniformScaling": false,
+	"reIntegrateRotationIntoRotationQuaternion": false,
+	"name": "Ring2.L_end",
+	"id": "596f51b0-3d81-4ca1-90ce-8fc089699b1a",
+	"state": "",
+	"metadata": {},
+	"type": "TransformNode",
+	"uniqueId": 1212,
+	"parentId": "fd708ce7-49f3-40af-a007-78bc156a02ad",
+	"localMatrix": {
+		"0": 1,
+		"1": 0,
+		"2": 0,
+		"3": 0,
+		"4": 0,
+		"5": 1,
+		"6": 0,
+		"7": 0,
+		"8": 0,
+		"9": 0,
+		"10": 1,
+		"11": 0,
+		"12": 0,
+		"13": 0,
+		"14": 0,
+		"15": 1
+	},
+	"isEnabled": true
+}

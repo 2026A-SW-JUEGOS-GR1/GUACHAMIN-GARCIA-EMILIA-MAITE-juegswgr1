@@ -1,0 +1,55 @@
+{
+	"tags": null,
+	"position": [
+		-0.00636880612000823,
+		0.0003057920839637518,
+		0.0005701399641111493
+	],
+	"rotation": [
+		0,
+		0,
+		0
+	],
+	"rotationQuaternion": [
+		5.089639216748765e-7,
+		0.6955496072769165,
+		0.7184780836105347,
+		6.19279376223858e-7
+	],
+	"scaling": [
+		1,
+		1.00000035762787,
+		1.00000011920929
+	],
+	"billboardMode": 0,
+	"scalingDeterminant": 1,
+	"infiniteDistance": false,
+	"ignoreNonUniformScaling": false,
+	"reIntegrateRotationIntoRotationQuaternion": false,
+	"name": "Foot.R",
+	"id": "429d9199-675e-40e6-9a08-76da60d4c454",
+	"state": "",
+	"metadata": {},
+	"type": "TransformNode",
+	"uniqueId": 698,
+	"parentId": "521b7507-7244-4ae5-84e8-169df36b5a38",
+	"localMatrix": {
+		"0": 1,
+		"1": 0,
+		"2": 0,
+		"3": 0,
+		"4": 0,
+		"5": 1,
+		"6": 0,
+		"7": 0,
+		"8": 0,
+		"9": 0,
+		"10": 1,
+		"11": 0,
+		"12": 0,
+		"13": 0,
+		"14": 0,
+		"15": 1
+	},
+	"isEnabled": true
+}

@@ -1,0 +1,55 @@
+{
+	"tags": null,
+	"position": [
+		-0.0000205049836949911,
+		-0.000965745421126485,
+		-0.00112671672832221
+	],
+	"rotation": [
+		0,
+		0,
+		0
+	],
+	"rotationQuaternion": [
+		-0.118955060839653,
+		-2.65790362163898e-7,
+		-5.33846673533844e-8,
+		0.992899656295776
+	],
+	"scaling": [
+		1,
+		1,
+		0.999999940395355
+	],
+	"billboardMode": 0,
+	"scalingDeterminant": 1,
+	"infiniteDistance": false,
+	"ignoreNonUniformScaling": false,
+	"reIntegrateRotationIntoRotationQuaternion": false,
+	"name": "Hips",
+	"id": "32292d04-3e1a-4a74-969a-71c4e6953887",
+	"state": "",
+	"metadata": {},
+	"type": "TransformNode",
+	"uniqueId": 1165,
+	"parentId": "abec33e0-281c-4d76-9ec7-d2441db522f5",
+	"localMatrix": {
+		"0": 1,
+		"1": 0,
+		"2": 0,
+		"3": 0,
+		"4": 0,
+		"5": 1,
+		"6": 0,
+		"7": 0,
+		"8": 0,
+		"9": 0,
+		"10": 1,
+		"11": 0,
+		"12": 0,
+		"13": 0,
+		"14": 0,
+		"15": 1
+	},
+	"isEnabled": true
+}

@@ -1,0 +1,55 @@
+{
+	"tags": null,
+	"position": [
+		-0.25051671266555786,
+		5.755570100518526e-7,
+		-0.00007283689774340019
+	],
+	"rotation": [
+		0,
+		0,
+		0
+	],
+	"rotationQuaternion": [
+		-0.004063833504915237,
+		0.6227141618728638,
+		-0.004470687359571457,
+		-0.7824262380599976
+	],
+	"scaling": [
+		1.0000009536743164,
+		1.000000238418579,
+		0.9999997019767761
+	],
+	"billboardMode": 0,
+	"scalingDeterminant": 1,
+	"infiniteDistance": false,
+	"ignoreNonUniformScaling": false,
+	"reIntegrateRotationIntoRotationQuaternion": false,
+	"name": "torso_joint_3",
+	"id": "2a40750d-5f6a-466e-8a9b-1c8b3416ac8d",
+	"state": "",
+	"metadata": {},
+	"type": "TransformNode",
+	"uniqueId": 257,
+	"parentId": "562ff9cc-547c-4047-b417-f02ab9b70321",
+	"localMatrix": {
+		"0": 1,
+		"1": 0,
+		"2": 0,
+		"3": 0,
+		"4": 0,
+		"5": 1,
+		"6": 0,
+		"7": 0,
+		"8": 0,
+		"9": 0,
+		"10": 1,
+		"11": 0,
+		"12": 0,
+		"13": 0,
+		"14": 0,
+		"15": 1
+	},
+	"isEnabled": true
+}

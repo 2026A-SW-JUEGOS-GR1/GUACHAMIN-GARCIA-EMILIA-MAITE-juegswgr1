@@ -1,0 +1,55 @@
+{
+	"tags": null,
+	"position": [
+		7.45058043039037e-11,
+		0.00189366587437689,
+		-2.23517404585039e-9
+	],
+	"rotation": [
+		0,
+		0,
+		0
+	],
+	"rotationQuaternion": [
+		-0.04186921566724777,
+		-0.012042732909321785,
+		0.5272380113601685,
+		0.8486000299453735
+	],
+	"scaling": [
+		1,
+		1,
+		1
+	],
+	"billboardMode": 0,
+	"scalingDeterminant": 1,
+	"infiniteDistance": false,
+	"ignoreNonUniformScaling": false,
+	"reIntegrateRotationIntoRotationQuaternion": false,
+	"name": "Index2.R",
+	"id": "6b43eaeb-338a-4a28-a33e-28f84d1d8917",
+	"state": "",
+	"metadata": {},
+	"type": "TransformNode",
+	"uniqueId": 676,
+	"parentId": "71f0586b-6f51-4545-8dd2-14eaba998eeb",
+	"localMatrix": {
+		"0": 1,
+		"1": 0,
+		"2": 0,
+		"3": 0,
+		"4": 0,
+		"5": 1,
+		"6": 0,
+		"7": 0,
+		"8": 0,
+		"9": 0,
+		"10": 1,
+		"11": 0,
+		"12": 0,
+		"13": 0,
+		"14": 0,
+		"15": 1
+	},
+	"isEnabled": true
+}

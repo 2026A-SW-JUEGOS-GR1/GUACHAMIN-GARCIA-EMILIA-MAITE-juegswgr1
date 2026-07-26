@@ -1,0 +1,141 @@
+{
+	"materials": [],
+	"meshes": [
+		{
+			"name": "Foot.L",
+			"id": "22d5aa3e-28dd-4aaf-b38a-35708ee1c6aa",
+			"uniqueId": 601,
+			"type": "Mesh",
+			"position": [
+				0.000094687937234994,
+				0.00316882971674204,
+				0.00383445085026324
+			],
+			"rotationQuaternion": [
+				1.04703566705666e-7,
+				-0.0162129774689674,
+				0.99986857175827,
+				1.96430562482419e-7
+			],
+			"scaling": [
+				1,
+				1.00000011920929,
+				1.00000011920929
+			],
+			"localMatrix": {
+				"0": 1,
+				"1": 0,
+				"2": 0,
+				"3": 0,
+				"4": 0,
+				"5": 1,
+				"6": 0,
+				"7": 0,
+				"8": 0,
+				"9": 0,
+				"10": 1,
+				"11": 0,
+				"12": 0,
+				"13": 0,
+				"14": 0,
+				"15": 1
+			},
+			"isEnabled": true,
+			"isVisible": true,
+			"infiniteDistance": false,
+			"pickable": true,
+			"receiveShadows": false,
+			"billboardMode": 0,
+			"visibility": 1,
+			"checkCollisions": false,
+			"isBlocker": false,
+			"overrideMaterialSideOrientation": 0,
+			"parentId": "cb4c05c8-5c59-45b4-8929-1fd7a49e94f4",
+			"isUnIndexed": false,
+			"geometryId": "d3fa09fc-11a3-4a7e-b0aa-b6b4e414f3f3",
+			"subMeshes": null,
+			"materialId": "b544995d-493b-48ba-9869-c10d9f5b26eb",
+			"metadata": {
+				"basePoseMatrix": {
+					"0": -0.009999999776482582,
+					"1": -9.586698102026503e-10,
+					"2": 5.20143372817472e-10,
+					"3": 0,
+					"4": 5.201436503732282e-10,
+					"5": -1.982294106639415e-9,
+					"6": 0.009999999776482582,
+					"7": 0,
+					"8": 9.586713645148848e-10,
+					"9": -0.010000000707805157,
+					"10": -1.821807593671565e-9,
+					"11": 0,
+					"12": -0.006240579765290022,
+					"13": 0.0019111449364572763,
+					"14": -0.003976635634899139,
+					"15": 1
+				},
+				"originalSourceFile": {
+					"id": "Foot.L",
+					"name": "Foot.L",
+					"sceneFileName": "RobotExpressive.glb"
+				},
+				"isPickable": false
+			},
+			"instances": [],
+			"animations": [],
+			"ranges": [],
+			"layerMask": 268435455,
+			"alphaIndex": 1.7976931348623157e+308,
+			"hasVertexAlpha": false,
+			"overlayAlpha": 0.5,
+			"overlayColor": [
+				1,
+				0,
+				0
+			],
+			"applyFog": true,
+			"delayLoadingFile": "geometries/d3fa09fc-11a3-4a7e-b0aa-b6b4e414f3f3.babylonbinarymeshdata",
+			"boundingBoxMaximum": [
+				0.00247850851155818,
+				0.00440958561375737,
+				-0.00167820509523153
+			],
+			"boundingBoxMinimum": [
+				-0.00248032342642546,
+				-0.00506817689165473,
+				-0.00417967978864908
+			],
+			"_binaryInfo": {
+				"positionsAttrDesc": {
+					"count": 192,
+					"stride": 3,
+					"offset": 0,
+					"dataType": 1
+				},
+				"normalsAttrDesc": {
+					"count": 192,
+					"stride": 3,
+					"offset": 768,
+					"dataType": 1
+				},
+				"indicesAttrDesc": {
+					"count": 99,
+					"stride": 1,
+					"offset": 1536,
+					"dataType": 0
+				},
+				"subMeshesAttrDesc": {
+					"count": 1,
+					"stride": 5,
+					"offset": 1932,
+					"dataType": 0
+				}
+			},
+			"positions": null,
+			"normals": null,
+			"indices": null
+		}
+	],
+	"multiMaterials": [],
+	"lods": []
+}

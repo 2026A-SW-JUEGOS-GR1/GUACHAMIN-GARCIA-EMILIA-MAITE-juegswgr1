@@ -1,0 +1,55 @@
+{
+	"tags": null,
+	"position": [
+		-0.03554629161953926,
+		-0.2154989093542099,
+		0.10423310101032257
+	],
+	"rotation": [
+		0,
+		0,
+		0
+	],
+	"rotationQuaternion": [
+		-0.0652962327003479,
+		0.9186970591545105,
+		-0.051731694489717484,
+		0.3860779106616974
+	],
+	"scaling": [
+		1.0000003576278687,
+		1.0000001192092896,
+		1.000000238418579
+	],
+	"billboardMode": 0,
+	"scalingDeterminant": 1,
+	"infiniteDistance": false,
+	"ignoreNonUniformScaling": false,
+	"reIntegrateRotationIntoRotationQuaternion": false,
+	"name": "Skeleton_arm_joint_R__2_",
+	"id": "7949bd02-f462-4eea-a472-7b1f764a7b70",
+	"state": "",
+	"metadata": {},
+	"type": "TransformNode",
+	"uniqueId": 259,
+	"parentId": "4f49265d-c8b7-405c-8e8b-619d06078a96",
+	"localMatrix": {
+		"0": 1,
+		"1": 0,
+		"2": 0,
+		"3": 0,
+		"4": 0,
+		"5": 1,
+		"6": 0,
+		"7": 0,
+		"8": 0,
+		"9": 0,
+		"10": 1,
+		"11": 0,
+		"12": 0,
+		"13": 0,
+		"14": 0,
+		"15": 1
+	},
+	"isEnabled": true
+}

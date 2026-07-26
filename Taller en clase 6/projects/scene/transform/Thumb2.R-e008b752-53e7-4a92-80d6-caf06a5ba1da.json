@@ -1,0 +1,55 @@
+{
+	"tags": null,
+	"position": [
+		-5.86733217566859e-10,
+		0.00136672728694975,
+		-1.78813930329369e-9
+	],
+	"rotation": [
+		0,
+		0,
+		0
+	],
+	"rotationQuaternion": [
+		-0.13557212054729462,
+		0.7351329922676086,
+		0.5946211218833923,
+		-0.2960158884525299
+	],
+	"scaling": [
+		1,
+		1.00000071525574,
+		1.00000071525574
+	],
+	"billboardMode": 0,
+	"scalingDeterminant": 1,
+	"infiniteDistance": false,
+	"ignoreNonUniformScaling": false,
+	"reIntegrateRotationIntoRotationQuaternion": false,
+	"name": "Thumb2.R",
+	"id": "e008b752-53e7-4a92-80d6-caf06a5ba1da",
+	"state": "",
+	"metadata": {},
+	"type": "TransformNode",
+	"uniqueId": 672,
+	"parentId": "e800ddca-c9e4-4652-af95-90c6b42b3235",
+	"localMatrix": {
+		"0": 1,
+		"1": 0,
+		"2": 0,
+		"3": 0,
+		"4": 0,
+		"5": 1,
+		"6": 0,
+		"7": 0,
+		"8": 0,
+		"9": 0,
+		"10": 1,
+		"11": 0,
+		"12": 0,
+		"13": 0,
+		"14": 0,
+		"15": 1
+	},
+	"isEnabled": true
+}

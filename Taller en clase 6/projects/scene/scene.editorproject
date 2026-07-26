@@ -1,0 +1,950 @@
+{
+	"animationGroups": [
+		"Dance.json",
+		"Death.json",
+		"Idle.json",
+		"Jump.json",
+		"Punch.json",
+		"No.json",
+		"Running.json",
+		"animation0.json",
+		"Standing.json",
+		"Sitting.json",
+		"Walking.json",
+		"ThumbsUp.json",
+		"WalkJump.json",
+		"Wave.json",
+		"Yes.json",
+		"AnimStack!mixamo.com.json",
+		"AnimStack!mixamo.com.json"
+	],
+	"cameras": [
+		"camera-05e93a47-ec25-41ad-a1df-16f279c32246.json",
+		"New Free Camera-80fc0824-6677-419e-8f2f-a6d78cb30838.json"
+	],
+	"materials": [
+		{
+			"isMultiMaterial": false,
+			"bindedMeshes": [
+				"c88330ef-7875-4e04-a473-34d56681cafe",
+				"5a510a7c-2f8c-448e-a10b-eb011b184643"
+			],
+			"json": "materials/ground.material"
+		},
+		{
+			"isMultiMaterial": false,
+			"bindedMeshes": [
+				"6a927ea7-51d9-4248-9b80-4d34b53b386e"
+			],
+			"json": "materials/sky.material"
+		},
+		{
+			"isMultiMaterial": false,
+			"bindedMeshes": [
+				"e22f3d3a-65b2-4993-8c52-cb05d2af8278",
+				"73571812-8ee0-41d3-a312-d58cbddfe2e1",
+				"6285cc48-11bb-44c5-a911-31e94ab7d008",
+				"5388e09e-2ed8-4dd2-91d6-ad0e686372fa",
+				"eda8d45c-4b92-42d1-97cd-c93fb23a70b0",
+				"36e33bc4-bb6e-4454-b5c0-8ddf39be17ae",
+				"53a8d140-3684-4d13-b87c-859c937791d8",
+				"69f98004-c51a-4688-ad8f-30a72979f84c",
+				"1f6c50e3-217f-49d8-8474-ec34ebc758bf",
+				"ab99e101-65ee-4cd5-a3ee-6c909adf18f2"
+			],
+			"json": "materials/cube.material"
+		},
+		{
+			"isMultiMaterial": false,
+			"bindedMeshes": [
+				"a2518ca9-c3e2-4107-8911-fecb0d4ebfb0"
+			],
+			"json": "materials/Cesium_Man-effect-Cesium_Man-effect.material"
+		},
+		{
+			"isMultiMaterial": false,
+			"bindedMeshes": [
+				"e81efd69-11e3-4924-af57-e39a45fb1ca7",
+				"7a2857e8-fa30-4397-b416-fb1bd4819422",
+				"aecfce1a-cf2f-446e-9f40-ca1439addc48",
+				"4a5b739d-a382-4b89-89e3-b53479975ada",
+				"fd814e54-2858-4b9f-b735-2f00d5948eb6",
+				"a41ac3f9-4eb6-4573-a7e4-206d28d3d392"
+			],
+			"json": "materials/Grey-Grey.material"
+		},
+		{
+			"isMultiMaterial": false,
+			"bindedMeshes": [
+				"f37f3c15-bf72-42e7-97c2-c7bf56f5e7f1",
+				"5a82de6d-79b1-432c-bda0-920fb9d4063d",
+				"1880b010-5954-4e0d-839c-c5dc52107f8e",
+				"921db88e-49c4-4c26-9fbe-9b0f9d3f8c39",
+				"1048f666-6d57-4616-aa69-e64d7f812c2c",
+				"76464729-5528-466b-a307-00ada158b37c",
+				"43910b6d-c61d-4e81-be5e-2b48c2f4481e",
+				"e03a0aaa-2111-4314-9ebd-0c4fd8221467",
+				"8b56d890-8cfb-423c-a962-fea522a1f737",
+				"a7bdb426-3422-4cc1-97e3-a1806f5fe086",
+				"b3c7a656-248a-446f-b721-a5a20fa422f8",
+				"73ec3c84-09f1-4075-b45a-1c39e47d020d"
+			],
+			"json": "materials/Main-Main.material"
+		},
+		{
+			"isMultiMaterial": false,
+			"bindedMeshes": [
+				"af1df6c8-5377-4d58-b3fe-abc99dc2725c"
+			],
+			"json": "materials/Black-Black.material"
+		},
+		{
+			"isMultiMaterial": false,
+			"bindedMeshes": [
+				"bf70e0f2-4387-4e7a-a532-285db7ff0dcc"
+			],
+			"json": "materials/Material!Beta_HighLimbsGeoSG3-562942656.material"
+		},
+		{
+			"isMultiMaterial": false,
+			"bindedMeshes": [
+				"4b3c3efe-a2e7-4084-899c-a512cd2402bb"
+			],
+			"json": "materials/Material!Beta_Joints_MAT1-562948016.material"
+		},
+		{
+			"isMultiMaterial": false,
+			"bindedMeshes": [
+				"22d5aa3e-28dd-4aaf-b38a-35708ee1c6aa",
+				"5f53fe64-fbf0-4ff3-92d4-b9e5d1e51f95",
+				"e8ff5291-2510-4041-86db-8fe7f4c0e304",
+				"0c865072-743e-44d3-a2e8-c332dbcc0deb",
+				"d998d414-bf9c-4613-af13-0a13ae11f218",
+				"34ee024c-2d0c-4cf9-9d49-5792d11e7c1f"
+			],
+			"json": "Grey-Grey.material"
+		},
+		{
+			"isMultiMaterial": false,
+			"bindedMeshes": [
+				"184a95a0-9120-4a27-8b56-c521c4bd5475",
+				"1f6c75ef-7e9d-4c26-a0b9-cda13589b92d",
+				"38588979-740c-417f-9834-f674273a191f",
+				"612d035f-0d61-45d4-bed7-e3a8821eb713",
+				"bf187f60-9e05-46e6-8d1b-8ff9e4d4fa93",
+				"66728526-0c2c-41f7-8be4-80d525a76f28",
+				"6530f477-ef8c-4d35-8cfa-b5aa19734917",
+				"5f5aaeb6-ecc8-4ad3-9157-bf9933349a61",
+				"c41bf5c0-9dc3-4ced-a6f7-78d5e1064147",
+				"6c9c37b5-17e3-4110-8e3c-088dc2ef3682",
+				"0868526c-b46f-4fdf-b7ee-ad4466a9e94e",
+				"1f76a6e9-da03-4aa0-939a-44408d3fd84c"
+			],
+			"json": "Main-Main.material"
+		},
+		{
+			"isMultiMaterial": false,
+			"bindedMeshes": [
+				"395041ad-9309-4b2a-8e86-2f1de3cc8a69"
+			],
+			"json": "Black-Black.material"
+		}
+	],
+	"textures": [
+		"Cesium_Man-effect (Base Color).jpeg-1578ec1c-8c99-4609-802b-db4f984eb26c.json"
+	],
+	"meshes": [
+		"pared norte-e22f3d3a-65b2-4993-8c52-cb05d2af8278.json",
+		"sky-6a927ea7-51d9-4248-9b80-4d34b53b386e.json",
+		"pared sur-73571812-8ee0-41d3-a312-d58cbddfe2e1.json",
+		"pared este-6285cc48-11bb-44c5-a911-31e94ab7d008.json",
+		"New Ground-c88330ef-7875-4e04-a473-34d56681cafe.json",
+		"pared oeste-5388e09e-2ed8-4dd2-91d6-ad0e686372fa.json",
+		"Division_Cocina-eda8d45c-4b92-42d1-97cd-c93fb23a70b0.json",
+		"Segundo_Piso-11c236c8-57c5-4270-8ff1-77325905d1f6.json",
+		"Techo-36e33bc4-bb6e-4454-b5c0-8ddf39be17ae.json",
+		"pared sur 2p-53a8d140-3684-4d13-b87c-859c937791d8.json",
+		"pared este 2p-69f98004-c51a-4688-ad8f-30a72979f84c.json",
+		"pared oeste 2p-1f6c50e3-217f-49d8-8474-ec34ebc758bf.json",
+		"grada 1-e82f858a-4d21-4513-a333-05baf1b3f9ae.json",
+		"grada 2-33d347ce-ab79-4f59-bcb3-fe113e096584.json",
+		"grada 3-69f08163-ad6f-4c00-8007-a48ce0e2b245.json",
+		"grada 4-cff21188-bcbd-445e-b866-56616952cb97.json",
+		"grada 5-bd059fce-75e4-4cdf-b30b-8de087c241bd.json",
+		"grada 6-9b6e42d2-ffd2-48d9-ae34-0f98b1c3a8ab.json",
+		"grada 7-fe8e0097-5764-4246-a13c-83d1da445a70.json",
+		"grada 8-cb70ce3d-b15a-408f-8f21-6876524516b1.json",
+		"pared norte 2p-ab99e101-65ee-4cd5-a3ee-6c909adf18f2.json",
+		"New Empty Mesh-d04c190a-18c8-47b7-abe1-ee9230e60b01.json",
+		"Piso-6a9c2dc8-1b96-40c9-a00a-07d7fd66effe.json",
+		"New Ground-5a510a7c-2f8c-448e-a10b-eb011b184643.json",
+		"__root__-1c68a198-804d-4e0a-a3be-df9a7a1afea0.json",
+		"Cesium_Man-a2518ca9-c3e2-4107-8911-fecb0d4ebfb0.json",
+		"__root__-7b46d8c5-7317-47c2-9a21-08639f3f546b.json",
+		"Foot.L-e81efd69-11e3-4924-af57-e39a45fb1ca7.json",
+		"Torso_primitive0-7a2857e8-fa30-4397-b416-fb1bd4819422.json",
+		"Torso_primitive1-f37f3c15-bf72-42e7-97c2-c7bf56f5e7f1.json",
+		"Head_primitive0-aecfce1a-cf2f-446e-9f40-ca1439addc48.json",
+		"Head_primitive1-5a82de6d-79b1-432c-bda0-920fb9d4063d.json",
+		"Head_primitive2-af1df6c8-5377-4d58-b3fe-abc99dc2725c.json",
+		"Shoulder.L-1880b010-5954-4e0d-839c-c5dc52107f8e.json",
+		"Arm.L-921db88e-49c4-4c26-9fbe-9b0f9d3f8c39.json",
+		"Shoulder.R-1048f666-6d57-4616-aa69-e64d7f812c2c.json",
+		"Arm.R-76464729-5528-466b-a307-00ada158b37c.json",
+		"Leg.L-43910b6d-c61d-4e81-be5e-2b48c2f4481e.json",
+		"LowerLeg.L-e03a0aaa-2111-4314-9ebd-0c4fd8221467.json",
+		"Leg.R-8b56d890-8cfb-423c-a962-fea522a1f737.json",
+		"LowerLeg.R-a7bdb426-3422-4cc1-97e3-a1806f5fe086.json",
+		"Foot.R-4a5b739d-a382-4b89-89e3-b53479975ada.json",
+		"Hand.R_primitive0-b3c7a656-248a-446f-b721-a5a20fa422f8.json",
+		"Hand.R_primitive1-fd814e54-2858-4b9f-b735-2f00d5948eb6.json",
+		"Hand.L_primitive0-73ec3c84-09f1-4075-b45a-1c39e47d020d.json",
+		"Hand.L_primitive1-a41ac3f9-4eb6-4573-a7e4-206d28d3d392.json",
+		"Model!Beta_Surface-bf70e0f2-4387-4e7a-a532-285db7ff0dcc.json",
+		"Model!Beta_Joints-4b3c3efe-a2e7-4084-899c-a512cd2402bb.json",
+		"__root__-12253374-99c9-4924-b024-8eb6315b3438.json",
+		"Foot.L-22d5aa3e-28dd-4aaf-b38a-35708ee1c6aa.json",
+		"Torso_primitive0-5f53fe64-fbf0-4ff3-92d4-b9e5d1e51f95.json",
+		"Torso_primitive1-184a95a0-9120-4a27-8b56-c521c4bd5475.json",
+		"Head_primitive0-e8ff5291-2510-4041-86db-8fe7f4c0e304.json",
+		"Head_primitive1-1f6c75ef-7e9d-4c26-a0b9-cda13589b92d.json",
+		"Head_primitive2-395041ad-9309-4b2a-8e86-2f1de3cc8a69.json",
+		"Shoulder.L-38588979-740c-417f-9834-f674273a191f.json",
+		"Arm.L-612d035f-0d61-45d4-bed7-e3a8821eb713.json",
+		"Shoulder.R-bf187f60-9e05-46e6-8d1b-8ff9e4d4fa93.json",
+		"Arm.R-66728526-0c2c-41f7-8be4-80d525a76f28.json",
+		"Leg.L-6530f477-ef8c-4d35-8cfa-b5aa19734917.json",
+		"LowerLeg.L-5f5aaeb6-ecc8-4ad3-9157-bf9933349a61.json",
+		"Leg.R-c41bf5c0-9dc3-4ced-a6f7-78d5e1064147.json",
+		"LowerLeg.R-6c9c37b5-17e3-4110-8e3c-088dc2ef3682.json",
+		"Foot.R-0c865072-743e-44d3-a2e8-c332dbcc0deb.json",
+		"Hand.R_primitive0-0868526c-b46f-4fdf-b7ee-ad4466a9e94e.json",
+		"Hand.R_primitive1-d998d414-bf9c-4613-af13-0a13ae11f218.json",
+		"Hand.L_primitive0-1f76a6e9-da03-4aa0-939a-44408d3fd84c.json",
+		"Hand.L_primitive1-34ee024c-2d0c-4cf9-9d49-5792d11e7c1f.json"
+	],
+	"transformNodes": [
+		"Armature-63d9868c-d936-4919-9f57-6ec59d8e2e6b.json",
+		"Cesium_Man-ac5724fb-abb2-4954-b73a-f35467560087.json",
+		"Skeleton_torso_joint_1-fdf120ff-8d8f-4bda-a5bc-b87393c197b6.json",
+		"leg_joint_R_1-fe3aef45-db10-4ccc-8201-311e131c2d16.json",
+		"leg_joint_R_2-8c70650c-3ac3-400d-9f9d-cff9d588acf9.json",
+		"leg_joint_R_3-553fa0a0-7fcc-439f-81db-72ac06803e74.json",
+		"leg_joint_R_5-b2a6f64b-377d-4cfd-9b36-58f928c70cbd.json",
+		"leg_joint_L_1-3eaea728-f28e-4ee6-bff5-e6e793ec4a34.json",
+		"leg_joint_L_2-b37caaf3-6d38-4b46-9ec2-1a8d1f614b57.json",
+		"leg_joint_L_3-91d1e74a-0984-44aa-941e-b0af369faed3.json",
+		"leg_joint_L_5-11efd618-04d9-4d54-b5a7-d4ff1c0f5d57.json",
+		"Skeleton_torso_joint_2-562ff9cc-547c-4047-b417-f02ab9b70321.json",
+		"torso_joint_3-2a40750d-5f6a-466e-8a9b-1c8b3416ac8d.json",
+		"Skeleton_arm_joint_R-4f49265d-c8b7-405c-8e8b-619d06078a96.json",
+		"Skeleton_arm_joint_R__2_-7949bd02-f462-4eea-a472-7b1f764a7b70.json",
+		"Skeleton_arm_joint_R__3_-870aecae-5520-4188-b9ce-ebc6c6d45525.json",
+		"Skeleton_arm_joint_L__4_-c7cf471a-b6af-4219-8884-cadd67551e0d.json",
+		"Skeleton_arm_joint_L__3_-94af0a38-46d5-4265-bc38-96165a1f2123.json",
+		"Skeleton_arm_joint_L__2_-14f16b7c-39ae-4e83-8a39-9f561564642e.json",
+		"Skeleton_neck_joint_1-5566cfe1-b199-471f-820c-b6f7b526d490.json",
+		"Skeleton_neck_joint_2-afdf0b61-e255-4e00-978b-d8f113529e38.json",
+		"RootNode-5caa14cf-d2bd-4e61-b3fb-ae84b8507481.json",
+		"RobotArmature-b9bafb6e-0ae0-423a-bf25-c5bdfc9d6137.json",
+		"Bone-38268ada-db86-4c2e-bfbc-34f61a1808bd.json",
+		"Foot.L-d3792d1d-67ad-48ab-9db7-d3fa703d7f7b.json",
+		"Foot.L_end-644bf896-328c-4927-a73c-23fedc7d25dd.json",
+		"Body-abec33e0-281c-4d76-9ec7-d2441db522f5.json",
+		"Torso-cb1912dc-aa39-4f6e-b0ea-9f3bf9d8d6fd.json",
+		"Hips-32292d04-3e1a-4a74-969a-71c4e6953887.json",
+		"Abdomen-8990d9e8-74a5-491c-8729-4eb141869adb.json",
+		"Torso-b3907212-e730-4d73-b135-1e56202c8695.json",
+		"Neck-1963b626-cae5-45cf-875b-14cf327d8130.json",
+		"Head-c160ed8b-f2a7-42cc-935c-484ef2f5575d.json",
+		"Head-569a6a34-e201-4ecf-9e2b-b180289feb35.json",
+		"Head_end-3acb0b46-3f10-49ee-b4d5-bc3f8d50eafc.json",
+		"Shoulder.L-8900ea96-8fbf-4288-9c2e-c67202353c6b.json",
+		"UpperArm.L-af56e7c3-6154-435a-bee8-96824e610c81.json",
+		"LowerArm.L-302f47e4-643c-4174-9c09-e8d0ca0bbf77.json",
+		"Palm2.L-1f9a7a5f-1e12-4fb5-94e9-627fac378e9f.json",
+		"Middle1.L-b9375ce5-c134-4652-8fb9-8ebfe0aec639.json",
+		"Middle2.L-2b57b188-f265-4246-9f7c-6dd4bac7310d.json",
+		"Middle2.L_end-a29c9d30-cebd-406f-8f25-5cd22641ccb5.json",
+		"Thumb.L-59371ffd-2dfa-473b-841d-b99c007a0f55.json",
+		"Thumb2.L-a844af11-2f17-46ba-8138-4c458c0d313c.json",
+		"Thumb2.L_end-4ee8a339-df81-423a-8385-084fbc393553.json",
+		"Palm1.L-4e6d4dc7-7945-43a9-94d9-3540aac29086.json",
+		"Index.L-01464b4f-2fc9-486f-af2d-c4b48b2e6c07.json",
+		"Index2.L-a2c99f86-9dd8-4b34-ae3c-d5a5877c8935.json",
+		"Index2.L_end-dcc294f7-fbea-4f0a-9826-d757db6ff9ca.json",
+		"Palm3.L-07e49322-94d8-4f7d-a5fc-a4db5b884327.json",
+		"Ring1.L-1e129c81-5b85-41d5-abf9-79dc41de58f0.json",
+		"Ring2.L-fd708ce7-49f3-40af-a007-78bc156a02ad.json",
+		"Ring2.L_end-596f51b0-3d81-4ca1-90ce-8fc089699b1a.json",
+		"Shoulder.R-f546f2aa-64f0-4a47-8e99-b62855f7c75a.json",
+		"UpperArm.R-448b52e2-b5c2-4072-9c67-f59d2ec9721e.json",
+		"LowerArm.R-c2d59c91-2f52-434e-a058-19250e73ef70.json",
+		"Palm2.R-05d09fc3-0bc3-438a-88bf-8e4318ae8f23.json",
+		"Middle1.R-c4a67c1a-e119-4237-a7fd-2119ac9bc210.json",
+		"Middle2.R-1233cfb9-a90b-462f-9b50-eed51b152a20.json",
+		"Middle2.R_end-973f12a7-89c3-4841-8966-0a4ab61ea5ee.json",
+		"Thumb.R-bcc05191-c880-4663-ae0e-980b42388fff.json",
+		"Thumb2.R-aa9a9e37-7a29-4397-98ef-248e9c98047a.json",
+		"Thumb2.R_end-9e7d3236-c589-4617-8776-32278c645a18.json",
+		"Palm1.R-034bc31c-acd2-4ad6-8842-18d87c02d15d.json",
+		"Index.R-4c71d37f-9969-4e0a-b882-f55b0c59efa9.json",
+		"Index2.R-b772a1d3-79b9-4551-a1ff-948b05abe8b7.json",
+		"Index2.R_end-e4fdb741-1840-4b48-b9ad-95878ebf1969.json",
+		"Palm3.R-a4ed4d8d-4e50-4804-8fee-ae55cb07fb97.json",
+		"Ring1.R-6983a087-1d91-4838-87a3-d7c18f40aca3.json",
+		"Ring2.R-7a65ee0c-2f08-4174-b65b-387366248eec.json",
+		"Ring2.R_end-0cf81c36-5325-446d-ac4c-4d69dd8797fd.json",
+		"UpperLeg.L-fa68e71b-0b19-4240-a091-33ef33469f80.json",
+		"LowerLeg.L-2885b600-b9b8-43bc-b2cb-582f1c0f361c.json",
+		"LowerLeg.L_end-cb3ad192-b9e9-4145-b674-b83af0f6544e.json",
+		"UpperLeg.R-32b1ad13-168d-4468-b364-fcc5686b7eb7.json",
+		"LowerLeg.R-e26deee0-a46c-41e3-834b-3c109ea48fdd.json",
+		"LowerLeg.R_end-6cbd45f0-826a-4c98-b8b6-a1167e58b100.json",
+		"PoleTarget.L-1003bb20-0cee-4be9-8ba9-153be1d2b564.json",
+		"PoleTarget.L_end-0809c2a1-44d9-4df5-999a-117435a4f132.json",
+		"Foot.R-5231ba70-db56-40d0-949d-94dc1fe423ff.json",
+		"Foot.R_end-a358ede3-dfb1-45b3-a8b1-fc8c68257e5a.json",
+		"PoleTarget.R-cd601159-57f9-48dd-bf49-7cc2ab33229e.json",
+		"PoleTarget.R_end-d6cd6fd0-c96f-4571-b40e-43be256327df.json",
+		"Hand.R-dc89ddaa-5b11-4068-bacc-06625c6b7cf0.json",
+		"Hand.R-a39e0182-cfbb-47ee-aba3-d2c06e85eb05.json",
+		"Hand.L-a7044c43-dc74-411a-b44a-cc3910485167.json",
+		"Hand.L-94d6900b-a3e8-4642-bc05-5ce33bc0f75c.json",
+		"Rumba Dancing.fbx-8f26a604-066f-4d8e-9cf8-c511cad6d21e.json",
+		"RootNode-1126361f-d703-4f0c-b6ac-a27b4d51878f.json",
+		"RobotArmature-ec68beea-4381-4e8e-b9ad-d021da327406.json",
+		"Bone-521b7507-7244-4ae5-84e8-169df36b5a38.json",
+		"Foot.L-cb4c05c8-5c59-45b4-8929-1fd7a49e94f4.json",
+		"Foot.L_end-f5a885fe-65bb-49d4-933b-49dbb6ec7df4.json",
+		"Body-10e506ec-cb98-4043-852b-3169d8d158bb.json",
+		"Torso-6b90ae30-9858-48e0-a3d5-8ec8bb74a424.json",
+		"Hips-c3e6f9db-8cbb-45a6-9556-518380a03da8.json",
+		"Abdomen-f922d206-4365-424a-86bf-7822f5d70df1.json",
+		"Torso-c28f22fc-87bd-4738-9ee1-5c50f7ac3ab6.json",
+		"Neck-4dac187d-4f55-4f05-ad09-55956db3c407.json",
+		"Head-dda85678-1ac8-47b1-99bc-ef0a80470d4c.json",
+		"Head-85108ce0-a284-4e77-8f49-aa011c182406.json",
+		"Head_end-2e5b227e-d30c-41bc-8401-a94183309e90.json",
+		"Shoulder.L-2e861b7b-ca77-46d6-8b42-71eb7bcb35ce.json",
+		"UpperArm.L-a50c61e5-3bd9-4c61-a906-206ce091e3e9.json",
+		"LowerArm.L-c570236a-6a85-441b-ab06-a226e18feb69.json",
+		"Palm2.L-b4d1c589-3179-44fb-8799-4edd40a77c89.json",
+		"Middle1.L-cfc6f24e-6955-44d4-9268-cae85300a20d.json",
+		"Middle2.L-e13eeee0-94ff-4a95-82b1-b8cabc37d930.json",
+		"Middle2.L_end-1d84a6ce-1bc1-42a4-8366-d537d883ac34.json",
+		"Thumb.L-13509eee-43d1-4ce8-999c-f733523dde53.json",
+		"Thumb2.L-11f5ede5-827d-40bc-92db-60c35a67a16d.json",
+		"Thumb2.L_end-dcb71fe9-5c64-4aeb-a8d6-678a0b525cb0.json",
+		"Palm1.L-f905aa03-ad91-40d3-a8b4-30aabe037446.json",
+		"Index.L-82be04d6-6456-4d97-8863-5824db0e4992.json",
+		"Index2.L-8d64c8bb-0221-45a7-8375-ecd2ffa396af.json",
+		"Index2.L_end-b59a3036-b007-4e75-ac76-a2f01a215839.json",
+		"Palm3.L-a514cef8-a317-494b-8898-9e0462206d2f.json",
+		"Ring1.L-b9801682-39d3-4054-9c94-259cbb308669.json",
+		"Ring2.L-7bad35fd-dafb-42ef-b545-6f6ff7c1897d.json",
+		"Ring2.L_end-1016900a-7f39-47b2-a14f-dd8358abe0ee.json",
+		"Shoulder.R-6fea5e71-bfec-4dbd-a58c-9e6d72eeb831.json",
+		"UpperArm.R-8605e0a2-1850-44ee-979a-afa5f3630ec5.json",
+		"LowerArm.R-50d094ed-f844-4467-be4c-484cbc73cca6.json",
+		"Palm2.R-cddea1cd-142a-44e4-bbf8-7c4693f6145f.json",
+		"Middle1.R-398b1ca8-830b-4ff9-9b13-cbac1d61b865.json",
+		"Middle2.R-706aa3aa-6b50-4a4a-b954-75ea570041ea.json",
+		"Middle2.R_end-3ba3ecfc-b0a5-4022-8d83-392e12d4ea68.json",
+		"Thumb.R-e800ddca-c9e4-4652-af95-90c6b42b3235.json",
+		"Thumb2.R-e008b752-53e7-4a92-80d6-caf06a5ba1da.json",
+		"Thumb2.R_end-6a9eccd8-b152-4405-a4f4-7f30400458a5.json",
+		"Palm1.R-dddf01f3-4b48-4325-aa9c-57608210edd8.json",
+		"Index.R-71f0586b-6f51-4545-8dd2-14eaba998eeb.json",
+		"Index2.R-6b43eaeb-338a-4a28-a33e-28f84d1d8917.json",
+		"Index2.R_end-6ce08c94-fc85-40ef-b758-a1f07a6ffad4.json",
+		"Palm3.R-b99df7c9-2438-4f88-81cb-fba251445197.json",
+		"Ring1.R-79434434-400a-4d11-b62d-3d3ecac9d211.json",
+		"Ring2.R-bd57c6a3-ba40-4cd9-b1b3-0cabd6adaf1d.json",
+		"Ring2.R_end-a2aa9f17-5246-400f-a10c-75d8bc6a619b.json",
+		"UpperLeg.L-619155de-3797-4084-bb07-761c49884d07.json",
+		"LowerLeg.L-7d02041c-ac14-4af2-8966-b57b545b407b.json",
+		"LowerLeg.L_end-ed79b419-18fc-4b0d-a766-f114ae1fe88d.json",
+		"UpperLeg.R-6e15f6c8-ad24-48a7-aa33-3825e12e859d.json",
+		"LowerLeg.R-8d43c38c-efd4-4fed-b7de-0ac9d3fca760.json",
+		"LowerLeg.R_end-f16e3f34-6229-4085-9c02-7af7d141e7bb.json",
+		"PoleTarget.L-1703527c-29c4-40ca-8fd3-734376797ed3.json",
+		"PoleTarget.L_end-946c60f4-e810-4b40-9cc3-a14f9a38aa50.json",
+		"Foot.R-429d9199-675e-40e6-9a08-76da60d4c454.json",
+		"Foot.R_end-d870ccaf-75e3-4320-8076-0df61d598a09.json",
+		"PoleTarget.R-ad115ff0-4b00-45fc-af26-884c3787410e.json",
+		"PoleTarget.R_end-9e078580-dd92-4f87-8dc8-b7662e1f6378.json",
+		"Hand.R-1f4972a9-e841-4d38-be6a-ea4e08b01e46.json",
+		"Hand.R-109f3709-336c-43ce-b3dd-d1cc770e78cc.json",
+		"Hand.L-1e50b01b-311c-4713-8dc4-7a436edd5d86.json",
+		"Hand.L-c8ed09c4-e3e6-4d5b-bda6-42294d3268c8.json"
+	],
+	"particleSystems": [],
+	"lights": [
+		{
+			"json": "sun-a76adafc-c695-43b9-bc2a-a5b1a01a6419.json",
+			"shadowGenerator": "sun-a76adafc-c695-43b9-bc2a-a5b1a01a6419.json"
+		},
+		{
+			"json": "luz sala-45b227f1-2cf9-4479-8aa5-ad17d4f0fa34.json"
+		},
+		{
+			"json": "luz sala 2-a816d504-e8ce-4c26-95f9-efa3dc6591f0.json"
+		}
+	],
+	"sounds": [],
+	"morphTargetManagers": [
+		"1172.json",
+		"1184.json",
+		"1178.json",
+		"619.json",
+		"625.json",
+		"631.json"
+	],
+	"reflectionProbes": [],
+	"proceduralTextures": [],
+	"scene": {
+		"autoClear": true,
+		"clearColor": [
+			0.2,
+			0.2,
+			0.30196078431372547,
+			1
+		],
+		"ambientColor": [
+			0,
+			0,
+			0
+		],
+		"gravity": [
+			0,
+			-9.807,
+			0
+		],
+		"collisionsEnabled": true,
+		"fogEnabled": true,
+		"physicsEnabled": true,
+		"physicsGravity": [
+			0,
+			0,
+			0
+		],
+		"physicsEngine": "CannonJSPlugin",
+		"imageProcessingConfiguration": {
+			"tags": null,
+			"colorCurves": {
+				"tags": null,
+				"_globalHue": 200,
+				"_globalDensity": 80,
+				"_globalSaturation": 80,
+				"_globalExposure": 0,
+				"_highlightsHue": 20,
+				"_highlightsDensity": 80,
+				"_highlightsSaturation": -80,
+				"_highlightsExposure": 0,
+				"_midtonesHue": 30,
+				"_midtonesDensity": 0,
+				"_midtonesSaturation": 0,
+				"_midtonesExposure": 0
+			},
+			"_colorCurvesEnabled": false,
+			"_colorGradingEnabled": false,
+			"_colorGradingWithGreenDepth": true,
+			"_colorGradingBGR": true,
+			"_exposure": 1,
+			"_toneMappingEnabled": false,
+			"_contrast": 1,
+			"vignetteStretch": 0,
+			"vignetteCenterX": 0,
+			"vignetteCenterY": 0,
+			"vignetteWeight": 1.5,
+			"vignetteColor": [
+				0,
+				0,
+				0,
+				0
+			],
+			"vignetteCameraFov": 0.5,
+			"_vignetteBlendMode": 0,
+			"_vignetteEnabled": false,
+			"_ditheringEnabled": false,
+			"_ditheringIntensity": 0.00392156862745098,
+			"_skipFinalColorClamp": false,
+			"_applyByPostProcess": false,
+			"_isEnabled": true
+		},
+		"animations": [],
+		"postProcessesEnabled": true,
+		"metadata": {
+			"script": {
+				"name": "None"
+			},
+			"postProcesses": {
+				"ssao": {
+					"enabled": true,
+					"json": {
+						"tags": null,
+						"totalStrength": 1.5,
+						"maxZ": 1000,
+						"minZAspect": 0.2,
+						"epsilon": 0.02,
+						"samples": 16,
+						"textureSamples": 1,
+						"_forceGeometryBuffer": false,
+						"_ratio": {
+							"ssaoRatio": 0.5,
+							"blurRatio": 0.5
+						},
+						"_textureType": 0,
+						"radius": 1,
+						"base": 0,
+						"bypassBlur": false,
+						"expensiveBlur": true,
+						"bilateralSamples": 16,
+						"bilateralSoften": 0,
+						"bilateralTolerance": 0,
+						"_name": "ssao",
+						"customType": "SSAO2RenderingPipeline"
+					}
+				},
+				"ssr": {
+					"enabled": false,
+					"json": {
+						"tags": null,
+						"samples": 1,
+						"maxDistance": 1000,
+						"step": 1,
+						"thickness": 0.5,
+						"strength": 1,
+						"reflectionSpecularFalloffExponent": 1,
+						"maxSteps": 1000,
+						"roughnessFactor": 0.2,
+						"selfCollisionNumSkip": 1,
+						"reflectivityThreshold": 0.04,
+						"_ssrDownsample": 0,
+						"ssrDownsample": 0,
+						"blurDispersionStrength": 0.03,
+						"blurDownsample": 0,
+						"enableSmoothReflections": false,
+						"environmentTextureIsProbe": false,
+						"attenuateScreenBorders": true,
+						"attenuateIntersectionDistance": true,
+						"attenuateIntersectionIterations": true,
+						"attenuateFacingCamera": false,
+						"attenuateBackfaceReflection": false,
+						"clipToFrustum": true,
+						"enableAutomaticThicknessComputation": false,
+						"backfaceDepthTextureDownsample": 0,
+						"backfaceForceDepthWriteTransparentMeshes": true,
+						"isEnabled": true,
+						"inputTextureColorIsInGammaSpace": true,
+						"generateOutputInGammaSpace": true,
+						"debug": false,
+						"_name": "ssr",
+						"customType": "SSRRenderingPipeline"
+					}
+				},
+				"screenSpaceReflections": {
+					"enabled": false
+				},
+				"default": {
+					"enabled": true,
+					"json": {
+						"serializedFromEditor": true,
+						"imageProcessing": {
+							"enabled": true,
+							"exposure": 1,
+							"contrast": 1,
+							"fromLinearSpace": true,
+							"toneMappingEnabled": false,
+							"colorCurvesEnabled": false,
+							"colorCurves": {
+								"tags": null,
+								"_globalHue": 200,
+								"_globalDensity": 80,
+								"_globalSaturation": 80,
+								"_globalExposure": 0,
+								"_highlightsHue": 20,
+								"_highlightsDensity": 80,
+								"_highlightsSaturation": -80,
+								"_highlightsExposure": 0,
+								"_midtonesHue": 30,
+								"_midtonesDensity": 0,
+								"_midtonesSaturation": 0,
+								"_midtonesExposure": 0
+							},
+							"colorGradingEnabled": false
+						},
+						"bloom": {
+							"enabled": false,
+							"bloomScale": 0.5,
+							"bloomWeight": 0.15,
+							"bloomKernel": 64,
+							"bloomThreshold": 0.9
+						},
+						"sharpen": {
+							"enabled": true,
+							"edgeAmount": 0.3,
+							"colorAmount": 1
+						},
+						"depthOfField": {
+							"enabled": false,
+							"fStop": 1.4,
+							"focalLength": 150,
+							"focusDistance": 2000,
+							"depthOfFieldBlurLevel": 0
+						},
+						"chromaticAberration": {
+							"enabled": false,
+							"aberrationAmount": 30,
+							"radialIntensity": 0,
+							"direction": [
+								0.707,
+								0.707
+							],
+							"centerPosition": [
+								0.5,
+								0.5
+							]
+						},
+						"grain": {
+							"enabled": false,
+							"animated": false,
+							"intensity": 30
+						},
+						"glowLayer": {
+							"enabled": false
+						},
+						"vignette": {
+							"enabled": false,
+							"vignetteWeight": 1.5,
+							"vignetteBlendMode": 0,
+							"vignetteColor": [
+								0,
+								0,
+								0,
+								0
+							]
+						},
+						"fxaa": {
+							"enabled": true
+						}
+					}
+				},
+				"motionBlur": {
+					"enabled": false
+				}
+			}
+		},
+		"environmentIntensity": 1,
+		"shadowGenerators": [
+			{
+				"className": "CascadedShadowGenerator",
+				"lightId": "a76adafc-c695-43b9-bc2a-a5b1a01a6419",
+				"id": "a76adafc-c695-43b9-bc2a-a5b1a01a6419",
+				"mapSize": 1024,
+				"forceBackFacesOnly": false,
+				"darkness": 0,
+				"transparencyShadow": false,
+				"frustumEdgeFalloff": 0,
+				"bias": 0.00005,
+				"normalBias": 0,
+				"usePercentageCloserFiltering": true,
+				"useContactHardeningShadow": false,
+				"contactHardeningLightSizeUVRatio": 0.1,
+				"filteringQuality": 0,
+				"useExponentialShadowMap": false,
+				"useBlurExponentialShadowMap": false,
+				"useCloseExponentialShadowMap": false,
+				"useBlurCloseExponentialShadowMap": false,
+				"usePoissonSampling": false,
+				"depthScale": 50,
+				"blurBoxOffset": 1,
+				"blurKernel": 1,
+				"blurScale": 2,
+				"useKernelBlur": false,
+				"renderList": [
+					"e22f3d3a-65b2-4993-8c52-cb05d2af8278"
+				],
+				"numCascades": 4,
+				"debug": false,
+				"stabilizeCascades": false,
+				"lambda": 1,
+				"cascadeBlendPercentage": 0.2,
+				"depthClamp": true,
+				"autoCalcDepthBounds": false,
+				"shadowMaxZ": 5000,
+				"penumbraDarkness": 1,
+				"freezeShadowCastersBoundingInfo": false,
+				"minDistance": 0,
+				"maxDistance": 1
+			}
+		],
+		"sounds": []
+	},
+	"assets": {
+		"meshes": [],
+		"graphs": [],
+		"prefabs": []
+	},
+	"cinematics": [],
+	"project": {
+		"camera": {
+			"tags": null,
+			"ellipsoid": [
+				0.5,
+				1,
+				0.5
+			],
+			"ellipsoidOffset": [
+				0,
+				0,
+				0
+			],
+			"checkCollisions": false,
+			"applyGravity": false,
+			"rotation": [
+				0.10157226687471975,
+				-1.4280692669557697,
+				0
+			],
+			"speed": 2,
+			"position": [
+				31.840237839921954,
+				5.756278546022705,
+				-2.423386561249271
+			],
+			"upVector": [
+				0,
+				1,
+				0
+			],
+			"fov": 0.8,
+			"projectionPlaneTilt": 0,
+			"minZ": 1,
+			"maxZ": 25312.5,
+			"inertia": 0.5,
+			"mode": 0,
+			"layerMask": 268435455,
+			"fovMode": 0,
+			"cameraRigMode": 0,
+			"name": "Editor Camera",
+			"id": "b5ff9af3-8573-45f3-b73f-fb766cfa4a7d",
+			"state": "",
+			"metadata": {
+				"script": {
+					"name": "None"
+				},
+				"detached": false
+			},
+			"uniqueId": 7,
+			"type": "EditorCamera",
+			"inputsmgr": {
+				"FreeCameraKeyboardMoveInput": {
+					"tags": null,
+					"keysUp": [
+						87
+					],
+					"keysUpward": [
+						69
+					],
+					"keysDown": [
+						83
+					],
+					"keysDownward": [
+						81
+					],
+					"keysLeft": [
+						65
+					],
+					"keysRight": [
+						68
+					],
+					"rotationSpeed": 0.5,
+					"keysRotateLeft": [],
+					"keysRotateRight": [],
+					"keysRotateUp": [],
+					"keysRotateDown": []
+				},
+				"FreeCameraMouseInput": {
+					"tags": null,
+					"buttons": [
+						0,
+						1,
+						2
+					],
+					"angularSensibility": 500
+				},
+				"FreeCameraMouseWheelInput": {
+					"tags": null,
+					"wheelXMoveRelative": 0,
+					"wheelYMoveRelative": 2,
+					"wheelPrecisionX": 3,
+					"wheelPrecisionY": 3,
+					"wheelPrecisionZ": 3
+				}
+			},
+			"animations": [],
+			"ranges": [],
+			"isEnabled": true
+		}
+	},
+	"postProcesses": {
+		"custom": [],
+		"ssao": {
+			"enabled": true,
+			"json": {
+				"tags": null,
+				"totalStrength": 1.5,
+				"maxZ": 1000,
+				"minZAspect": 0.2,
+				"epsilon": 0.02,
+				"samples": 16,
+				"textureSamples": 1,
+				"_forceGeometryBuffer": false,
+				"_ratio": {
+					"ssaoRatio": 0.5,
+					"blurRatio": 0.5
+				},
+				"_textureType": 0,
+				"radius": 1,
+				"base": 0,
+				"bypassBlur": false,
+				"expensiveBlur": true,
+				"bilateralSamples": 16,
+				"bilateralSoften": 0,
+				"bilateralTolerance": 0,
+				"_name": "ssao",
+				"customType": "SSAO2RenderingPipeline"
+			}
+		},
+		"ssr": {
+			"enabled": false,
+			"json": {
+				"tags": null,
+				"samples": 1,
+				"maxDistance": 1000,
+				"step": 1,
+				"thickness": 0.5,
+				"strength": 1,
+				"reflectionSpecularFalloffExponent": 1,
+				"maxSteps": 1000,
+				"roughnessFactor": 0.2,
+				"selfCollisionNumSkip": 1,
+				"reflectivityThreshold": 0.04,
+				"_ssrDownsample": 0,
+				"ssrDownsample": 0,
+				"blurDispersionStrength": 0.03,
+				"blurDownsample": 0,
+				"enableSmoothReflections": false,
+				"environmentTextureIsProbe": false,
+				"attenuateScreenBorders": true,
+				"attenuateIntersectionDistance": true,
+				"attenuateIntersectionIterations": true,
+				"attenuateFacingCamera": false,
+				"attenuateBackfaceReflection": false,
+				"clipToFrustum": true,
+				"enableAutomaticThicknessComputation": false,
+				"backfaceDepthTextureDownsample": 0,
+				"backfaceForceDepthWriteTransparentMeshes": true,
+				"isEnabled": true,
+				"inputTextureColorIsInGammaSpace": true,
+				"generateOutputInGammaSpace": true,
+				"debug": false,
+				"_name": "ssr",
+				"customType": "SSRRenderingPipeline"
+			}
+		},
+		"screenSpaceReflections": {
+			"enabled": false
+		},
+		"default": {
+			"enabled": true,
+			"json": {
+				"serializedFromEditor": true,
+				"imageProcessing": {
+					"enabled": true,
+					"exposure": 1,
+					"contrast": 1,
+					"fromLinearSpace": true,
+					"toneMappingEnabled": false,
+					"colorCurvesEnabled": false,
+					"colorCurves": {
+						"tags": null,
+						"_globalHue": 200,
+						"_globalDensity": 80,
+						"_globalSaturation": 80,
+						"_globalExposure": 0,
+						"_highlightsHue": 20,
+						"_highlightsDensity": 80,
+						"_highlightsSaturation": -80,
+						"_highlightsExposure": 0,
+						"_midtonesHue": 30,
+						"_midtonesDensity": 0,
+						"_midtonesSaturation": 0,
+						"_midtonesExposure": 0
+					},
+					"colorGradingEnabled": false
+				},
+				"bloom": {
+					"enabled": false,
+					"bloomScale": 0.5,
+					"bloomWeight": 0.15,
+					"bloomKernel": 64,
+					"bloomThreshold": 0.9
+				},
+				"sharpen": {
+					"enabled": true,
+					"edgeAmount": 0.3,
+					"colorAmount": 1
+				},
+				"depthOfField": {
+					"enabled": false,
+					"fStop": 1.4,
+					"focalLength": 150,
+					"focusDistance": 2000,
+					"depthOfFieldBlurLevel": 0
+				},
+				"chromaticAberration": {
+					"enabled": false,
+					"aberrationAmount": 30,
+					"radialIntensity": 0,
+					"direction": [
+						0.707,
+						0.707
+					],
+					"centerPosition": [
+						0.5,
+						0.5
+					]
+				},
+				"grain": {
+					"enabled": false,
+					"animated": false,
+					"intensity": 30
+				},
+				"glowLayer": {
+					"enabled": false
+				},
+				"vignette": {
+					"enabled": false,
+					"vignetteWeight": 1.5,
+					"vignetteBlendMode": 0,
+					"vignetteColor": [
+						0,
+						0,
+						0,
+						0
+					]
+				},
+				"fxaa": {
+					"enabled": true
+				}
+			}
+		},
+		"motionBlur": {
+			"enabled": false
+		}
+	},
+	"physicsEnabled": true
+}

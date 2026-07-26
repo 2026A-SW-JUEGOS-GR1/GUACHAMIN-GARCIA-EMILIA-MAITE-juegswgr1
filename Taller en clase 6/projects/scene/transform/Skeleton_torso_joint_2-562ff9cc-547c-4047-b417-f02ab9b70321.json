@@ -1,0 +1,55 @@
+{
+	"tags": null,
+	"position": [
+		0.000013468799807014875,
+		0.0009866019245237112,
+		0.1454170048236847
+	],
+	"rotation": [
+		0,
+		0,
+		0
+	],
+	"rotationQuaternion": [
+		0.0012152729323133826,
+		-0.7274839282035828,
+		0.0006061687599867582,
+		-0.686123251914978
+	],
+	"scaling": [
+		1.000000238418579,
+		1.0000001192092896,
+		0.9999994039535522
+	],
+	"billboardMode": 0,
+	"scalingDeterminant": 1,
+	"infiniteDistance": false,
+	"ignoreNonUniformScaling": false,
+	"reIntegrateRotationIntoRotationQuaternion": false,
+	"name": "Skeleton_torso_joint_2",
+	"id": "562ff9cc-547c-4047-b417-f02ab9b70321",
+	"state": "",
+	"metadata": {},
+	"type": "TransformNode",
+	"uniqueId": 256,
+	"parentId": "fdf120ff-8d8f-4bda-a5bc-b87393c197b6",
+	"localMatrix": {
+		"0": 1,
+		"1": 0,
+		"2": 0,
+		"3": 0,
+		"4": 0,
+		"5": 1,
+		"6": 0,
+		"7": 0,
+		"8": 0,
+		"9": 0,
+		"10": 1,
+		"11": 0,
+		"12": 0,
+		"13": 0,
+		"14": 0,
+		"15": 1
+	},
+	"isEnabled": true
+}

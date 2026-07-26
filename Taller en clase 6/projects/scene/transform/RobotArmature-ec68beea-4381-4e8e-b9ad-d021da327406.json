@@ -1,0 +1,55 @@
+{
+	"tags": null,
+	"position": [
+		0,
+		0,
+		0
+	],
+	"rotation": [
+		0,
+		0,
+		0
+	],
+	"rotationQuaternion": [
+		-0.707106828689575,
+		0,
+		0,
+		0.707106709480286
+	],
+	"scaling": [
+		100,
+		100,
+		100
+	],
+	"billboardMode": 0,
+	"scalingDeterminant": 1,
+	"infiniteDistance": false,
+	"ignoreNonUniformScaling": false,
+	"reIntegrateRotationIntoRotationQuaternion": false,
+	"name": "RobotArmature",
+	"id": "ec68beea-4381-4e8e-b9ad-d021da327406",
+	"state": "",
+	"metadata": {},
+	"type": "TransformNode",
+	"uniqueId": 598,
+	"parentId": "1126361f-d703-4f0c-b6ac-a27b4d51878f",
+	"localMatrix": {
+		"0": 1,
+		"1": 0,
+		"2": 0,
+		"3": 0,
+		"4": 0,
+		"5": 1,
+		"6": 0,
+		"7": 0,
+		"8": 0,
+		"9": 0,
+		"10": 1,
+		"11": 0,
+		"12": 0,
+		"13": 0,
+		"14": 0,
+		"15": 1
+	},
+	"isEnabled": true
+}

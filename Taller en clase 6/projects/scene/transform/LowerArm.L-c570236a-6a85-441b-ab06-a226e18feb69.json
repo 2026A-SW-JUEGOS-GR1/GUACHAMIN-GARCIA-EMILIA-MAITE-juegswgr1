@@ -1,0 +1,55 @@
+{
+	"tags": null,
+	"position": [
+		3.72529021519519e-11,
+		0.00657292222604156,
+		2.91969626253774e-9
+	],
+	"rotation": [
+		0,
+		0,
+		0
+	],
+	"rotationQuaternion": [
+		0.4656314551830291,
+		0.3024217784404754,
+		-0.5059988498687743,
+		0.6600708961486815
+	],
+	"scaling": [
+		1.00000023841858,
+		1.00000011920929,
+		1.00000035762787
+	],
+	"billboardMode": 0,
+	"scalingDeterminant": 1,
+	"infiniteDistance": false,
+	"ignoreNonUniformScaling": false,
+	"reIntegrateRotationIntoRotationQuaternion": false,
+	"name": "LowerArm.L",
+	"id": "c570236a-6a85-441b-ab06-a226e18feb69",
+	"state": "",
+	"metadata": {},
+	"type": "TransformNode",
+	"uniqueId": 644,
+	"parentId": "a50c61e5-3bd9-4c61-a906-206ce091e3e9",
+	"localMatrix": {
+		"0": 1,
+		"1": 0,
+		"2": 0,
+		"3": 0,
+		"4": 0,
+		"5": 1,
+		"6": 0,
+		"7": 0,
+		"8": 0,
+		"9": 0,
+		"10": 1,
+		"11": 0,
+		"12": 0,
+		"13": 0,
+		"14": 0,
+		"15": 1
+	},
+	"isEnabled": true
+}

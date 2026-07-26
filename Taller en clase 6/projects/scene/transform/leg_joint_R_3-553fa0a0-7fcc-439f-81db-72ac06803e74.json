@@ -1,0 +1,55 @@
+{
+	"tags": null,
+	"position": [
+		0.27546030282974243,
+		-0.0014317329041659832,
+		-0.014104840345680714
+	],
+	"rotation": [
+		0,
+		0,
+		0
+	],
+	"rotationQuaternion": [
+		0.0010036986786872149,
+		0.9158948063850403,
+		0.003159016603603959,
+		0.4014045298099518
+	],
+	"scaling": [
+		0.9999997615814209,
+		0.999999463558197,
+		1
+	],
+	"billboardMode": 0,
+	"scalingDeterminant": 1,
+	"infiniteDistance": false,
+	"ignoreNonUniformScaling": false,
+	"reIntegrateRotationIntoRotationQuaternion": false,
+	"name": "leg_joint_R_3",
+	"id": "553fa0a0-7fcc-439f-81db-72ac06803e74",
+	"state": "",
+	"metadata": {},
+	"type": "TransformNode",
+	"uniqueId": 250,
+	"parentId": "8c70650c-3ac3-400d-9f9d-cff9d588acf9",
+	"localMatrix": {
+		"0": 1,
+		"1": 0,
+		"2": 0,
+		"3": 0,
+		"4": 0,
+		"5": 1,
+		"6": 0,
+		"7": 0,
+		"8": 0,
+		"9": 0,
+		"10": 1,
+		"11": 0,
+		"12": 0,
+		"13": 0,
+		"14": 0,
+		"15": 1
+	},
+	"isEnabled": true
+}

@@ -1,0 +1,55 @@
+{
+	"tags": null,
+	"position": [
+		2.8393952584239e-16,
+		0.00584088359028101,
+		2.79396755731298e-10
+	],
+	"rotation": [
+		0,
+		0,
+		0
+	],
+	"rotationQuaternion": [
+		-0.04338092729449272,
+		-0.014181295409798622,
+		0.028290273621678352,
+		0.9985572695732117
+	],
+	"scaling": [
+		0.999999701976776,
+		0.999999940395355,
+		0.999999821186066
+	],
+	"billboardMode": 0,
+	"scalingDeterminant": 1,
+	"infiniteDistance": false,
+	"ignoreNonUniformScaling": false,
+	"reIntegrateRotationIntoRotationQuaternion": false,
+	"name": "Neck",
+	"id": "4dac187d-4f55-4f05-ad09-55956db3c407",
+	"state": "",
+	"metadata": {},
+	"type": "TransformNode",
+	"uniqueId": 615,
+	"parentId": "c28f22fc-87bd-4738-9ee1-5c50f7ac3ab6",
+	"localMatrix": {
+		"0": 1,
+		"1": 0,
+		"2": 0,
+		"3": 0,
+		"4": 0,
+		"5": 1,
+		"6": 0,
+		"7": 0,
+		"8": 0,
+		"9": 0,
+		"10": 1,
+		"11": 0,
+		"12": 0,
+		"13": 0,
+		"14": 0,
+		"15": 1
+	},
+	"isEnabled": true
+}
